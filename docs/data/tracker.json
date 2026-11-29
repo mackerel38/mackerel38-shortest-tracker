@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795943842,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 238,
+        "submission_id": 81184413,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184413",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0169",
+        "epoch_second": 1790865789,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 327,
+        "submission_id": 79661897,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/79661897",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0169_d",
+      "problem_name": "Disruption of Communication Network",
+      "problem_url": "https://atcoder.jp/contests/awc0169/tasks/awc0169_d"
+    },
+    {
+      "after": {
         "contest_id": "abc395",
         "epoch_second": 1794483423,
         "language": "A言語 (interpreter af48a2a)",
@@ -438,8 +461,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1795901029,
-  "generated_iso": "2026-11-28T21:23:49+00:00",
+  "generated_epoch": 1795950088,
+  "generated_iso": "2026-11-29T11:01:28+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -2914,12 +2937,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1790865789,
-      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 327,
-      "current_submission_id": 79661897,
-      "current_submission_url": "https://atcoder.jp/contests/awc0169/submissions/79661897",
-      "current_user_id": "mackerel38",
+      "current_epoch_second": 1795943842,
+      "current_language": "Ruby 3.4 (ruby 3.4.5)",
+      "current_length": 238,
+      "current_submission_id": 81184413,
+      "current_submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184413",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1790854543,
       "last_acquired_epoch": 1790854543,
       "problem_id": "awc0169_d",
@@ -2927,7 +2950,7 @@
       "problem_name": "Disruption of Communication Network",
       "problem_title": "D. Disruption of Communication Network",
       "problem_url": "https://atcoder.jp/contests/awc0169/tasks/awc0169_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1790865789,
       "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
       "target_length": 327,
@@ -8701,16 +8724,85 @@
     }
   ],
   "summary": {
-    "active_update_count": 19,
+    "active_update_count": 20,
     "ever_held_count": 373,
-    "holding_count": 354,
-    "loss_event_count": 19,
-    "lost_count": 19,
-    "update_log_count": 347,
-    "updated_count": 19
+    "holding_count": 353,
+    "loss_event_count": 20,
+    "lost_count": 20,
+    "update_log_count": 350,
+    "updated_count": 20
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795943842,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 238,
+        "submission_id": 81184413,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184413",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795942416,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 240,
+        "submission_id": 81184099,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184099",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0169_d",
+      "problem_name": "Disruption of Communication Network",
+      "problem_url": "https://atcoder.jp/contests/awc0169/tasks/awc0169_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795942416,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 240,
+        "submission_id": 81184099,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184099",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795942277,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 242,
+        "submission_id": 81184068,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184068",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0169_d",
+      "problem_name": "Disruption of Communication Network",
+      "problem_url": "https://atcoder.jp/contests/awc0169/tasks/awc0169_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0169",
+        "epoch_second": 1795942277,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 242,
+        "submission_id": 81184068,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/81184068",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0169",
+        "epoch_second": 1790865789,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 327,
+        "submission_id": 79661897,
+        "submission_url": "https://atcoder.jp/contests/awc0169/submissions/79661897",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0169_d",
+      "problem_name": "Disruption of Communication Network",
+      "problem_url": "https://atcoder.jp/contests/awc0169/tasks/awc0169_d"
+    },
     {
       "after": {
         "contest_id": "c-league2026-3-open",
