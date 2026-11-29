@@ -461,8 +461,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1795950088,
-  "generated_iso": "2026-11-29T11:01:28+00:00",
+  "generated_epoch": 1795979847,
+  "generated_iso": "2026-11-29T19:17:27+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -8678,35 +8678,21 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-11-29",
+  "recommendation_day": "2026-11-30",
   "recommendations": [
     {
       "current": {
-        "contest_id": "arc229",
-        "epoch_second": 1788617580,
-        "language": "C++ IOI-Style(GNU++20) (GCC 14.2.0)",
-        "length": 235,
-        "submission_id": 78985478,
-        "submission_url": "https://atcoder.jp/contests/arc229/submissions/78985478",
-        "user_id": "pengweixiang"
-      },
-      "problem_id": "arc229_f",
-      "problem_name": "Angst for All Pairs 2",
-      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_f"
-    },
-    {
-      "current": {
-        "contest_id": "abc405",
-        "epoch_second": 1789576111,
+        "contest_id": "arc227",
+        "epoch_second": 1786888846,
         "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 212,
-        "submission_id": 79301587,
-        "submission_url": "https://atcoder.jp/contests/abc405/submissions/79301587",
+        "length": 234,
+        "submission_id": 78472913,
+        "submission_url": "https://atcoder.jp/contests/arc227/submissions/78472913",
         "user_id": "negativesquare"
       },
-      "problem_id": "abc405_f",
-      "problem_name": "Chord Crossing",
-      "problem_url": "https://atcoder.jp/contests/abc405/tasks/abc405_f"
+      "problem_id": "arc227_a",
+      "problem_name": "Fermat Point of Binary Strings",
+      "problem_url": "https://atcoder.jp/contests/arc227/tasks/arc227_a"
     },
     {
       "current": {
