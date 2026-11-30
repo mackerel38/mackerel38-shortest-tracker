@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796007762,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 93,
+        "submission_id": 81195679,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0100",
+        "epoch_second": 1785222739,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 99,
+        "submission_id": 77915044,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915044",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0100_n",
+      "problem_name": "Stock Price Correction",
+      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n"
+    },
+    {
+      "after": {
         "contest_id": "awc0009",
         "epoch_second": 1795986176,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -484,8 +507,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796002329,
-  "generated_iso": "2026-11-30T01:32:09+00:00",
+  "generated_epoch": 1796035135,
+  "generated_iso": "2026-11-30T10:38:55+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -5864,12 +5887,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1785222739,
+      "current_epoch_second": 1796007762,
       "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 99,
-      "current_submission_id": 77915044,
-      "current_submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915044",
-      "current_user_id": "mackerel38",
+      "current_length": 93,
+      "current_submission_id": 81195679,
+      "current_submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1785222739,
       "last_acquired_epoch": 1785222739,
       "problem_id": "awc0100_n",
@@ -5877,7 +5900,7 @@
       "problem_name": "Stock Price Correction",
       "problem_title": "N. Stock Price Correction",
       "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785222739,
       "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
       "target_length": 99,
@@ -8733,16 +8756,62 @@
     }
   ],
   "summary": {
-    "active_update_count": 21,
+    "active_update_count": 22,
     "ever_held_count": 373,
-    "holding_count": 352,
-    "loss_event_count": 21,
-    "lost_count": 21,
-    "update_log_count": 351,
-    "updated_count": 21
+    "holding_count": 351,
+    "loss_event_count": 22,
+    "lost_count": 22,
+    "update_log_count": 353,
+    "updated_count": 22
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796007762,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 93,
+        "submission_id": 81195679,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796007703,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 96,
+        "submission_id": 81195667,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195667",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0100_n",
+      "problem_name": "Stock Price Correction",
+      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n"
+    },
+    {
+      "after": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796007703,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 96,
+        "submission_id": 81195667,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195667",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0100",
+        "epoch_second": 1785222739,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 99,
+        "submission_id": 77915044,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915044",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0100_n",
+      "problem_name": "Stock Price Correction",
+      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n"
+    },
     {
       "after": {
         "contest_id": "awc0009",
