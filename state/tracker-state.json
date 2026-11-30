@@ -38682,10 +38682,10 @@
     },
     "awc0004_d": {
       "contest_id": "awc0004",
-      "epoch_second": 1795883393,
+      "epoch_second": 1795992229,
       "language": "Ruby 3.4 (ruby 3.4.5)",
-      "length": 154,
-      "submission_id": 81168858,
+      "length": 144,
+      "submission_id": 81194140,
       "user_id": "yamadanull"
     },
     "awc0004_e": {
@@ -38834,11 +38834,11 @@
     },
     "awc0008_c": {
       "contest_id": "awc0008",
-      "epoch_second": null,
-      "language": null,
-      "length": 43,
-      "submission_id": 73451357,
-      "user_id": "Fleur"
+      "epoch_second": 1795981637,
+      "language": "Uiua (uiua 0.16.2)",
+      "length": 39,
+      "submission_id": 81193604,
+      "user_id": "yamadanull"
     },
     "awc0008_d": {
       "contest_id": "awc0008",
@@ -38882,11 +38882,11 @@
     },
     "awc0009_d": {
       "contest_id": "awc0009",
-      "epoch_second": 1785569373,
+      "epoch_second": 1795986176,
       "language": "Ruby 3.4 (ruby 3.4.5)",
-      "length": 123,
-      "submission_id": 77989822,
-      "user_id": "mackerel38"
+      "length": 101,
+      "submission_id": 81193872,
+      "user_id": "yamadanull"
     },
     "awc0009_e": {
       "contest_id": "awc0009",
@@ -45394,26 +45394,26 @@
     },
     "awc0168_c": {
       "contest_id": "awc0168",
-      "epoch_second": 1795799757,
+      "epoch_second": 1795988213,
       "language": "Ruby 3.4 (ruby 3.4.5)",
-      "length": 186,
-      "submission_id": 81110183,
+      "length": 185,
+      "submission_id": 81193987,
       "user_id": "yamadanull"
     },
     "awc0168_d": {
       "contest_id": "awc0168",
-      "epoch_second": 1795803084,
+      "epoch_second": 1795987785,
       "language": "Ruby 3.4 (ruby 3.4.5)",
-      "length": 197,
-      "submission_id": 81110451,
+      "length": 180,
+      "submission_id": 81193965,
       "user_id": "yamadanull"
     },
     "awc0168_e": {
       "contest_id": "awc0168",
-      "epoch_second": 1795968631,
+      "epoch_second": 1795982270,
       "language": "Ruby 3.4 (ruby 3.4.5)",
-      "length": 235,
-      "submission_id": 81192409,
+      "length": 233,
+      "submission_id": 81193649,
       "user_id": "yamadanull"
     },
     "awc0169_a": {
@@ -83590,7 +83590,7 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1795979847,
+  "last_checked_epoch": 1796002329,
   "recommendation_day": "2026-11-30",
   "recommendations": [
     "arc227_a",
@@ -105184,6 +105184,34 @@
     "81192409": {
       "epoch_second": 1795968631,
       "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81193604": {
+      "epoch_second": 1795981637,
+      "language": "Uiua (uiua 0.16.2)"
+    },
+    "81193649": {
+      "epoch_second": 1795982270,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81193872": {
+      "epoch_second": 1795986176,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81193962": {
+      "epoch_second": 1795987732,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81193965": {
+      "epoch_second": 1795987785,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81193987": {
+      "epoch_second": 1795988213,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81194140": {
+      "epoch_second": 1795992229,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
     }
   },
   "target_language_index_complete": true,
@@ -110729,6 +110757,7 @@
     "awc0002_d:80213234",
     "awc0003_d:80230489",
     "awc0009_d:77989822",
+    "awc0009_d:81193872",
     "awc0012_c:80199178",
     "awc0012_c:80227257",
     "awc0012_c:80253252",
@@ -117610,6 +117639,25 @@
         "user_id": "yamadanull"
       },
       "problem_id": "awc0169_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0009",
+        "epoch_second": 1795986176,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 101,
+        "submission_id": 81193872,
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0009",
+        "epoch_second": 1785569373,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 123,
+        "submission_id": 77989822,
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0009_d"
     }
   ],
   "version": 2

@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0009",
+        "epoch_second": 1795986176,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 101,
+        "submission_id": 81193872,
+        "submission_url": "https://atcoder.jp/contests/awc0009/submissions/81193872",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0009",
+        "epoch_second": 1785569373,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 123,
+        "submission_id": 77989822,
+        "submission_url": "https://atcoder.jp/contests/awc0009/submissions/77989822",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0009_d",
+      "problem_name": "Planting Flower Seeds",
+      "problem_url": "https://atcoder.jp/contests/awc0009/tasks/awc0009_d"
+    },
+    {
+      "after": {
         "contest_id": "awc0169",
         "epoch_second": 1795943842,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -461,8 +484,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1795979847,
-  "generated_iso": "2026-11-29T19:17:27+00:00",
+  "generated_epoch": 1796002329,
+  "generated_iso": "2026-11-30T01:32:09+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -4741,12 +4764,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1785569373,
+      "current_epoch_second": 1795986176,
       "current_language": "Ruby 3.4 (ruby 3.4.5)",
-      "current_length": 123,
-      "current_submission_id": 77989822,
-      "current_submission_url": "https://atcoder.jp/contests/awc0009/submissions/77989822",
-      "current_user_id": "mackerel38",
+      "current_length": 101,
+      "current_submission_id": 81193872,
+      "current_submission_url": "https://atcoder.jp/contests/awc0009/submissions/81193872",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1785569373,
       "last_acquired_epoch": 1785569373,
       "problem_id": "awc0009_d",
@@ -4754,7 +4777,7 @@
       "problem_name": "Planting Flower Seeds",
       "problem_title": "D. Planting Flower Seeds",
       "problem_url": "https://atcoder.jp/contests/awc0009/tasks/awc0009_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785569373,
       "target_language": "Ruby 3.4 (ruby 3.4.5)",
       "target_length": 123,
@@ -8710,16 +8733,39 @@
     }
   ],
   "summary": {
-    "active_update_count": 20,
+    "active_update_count": 21,
     "ever_held_count": 373,
-    "holding_count": 353,
-    "loss_event_count": 20,
-    "lost_count": 20,
-    "update_log_count": 350,
-    "updated_count": 20
+    "holding_count": 352,
+    "loss_event_count": 21,
+    "lost_count": 21,
+    "update_log_count": 351,
+    "updated_count": 21
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0009",
+        "epoch_second": 1795986176,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 101,
+        "submission_id": 81193872,
+        "submission_url": "https://atcoder.jp/contests/awc0009/submissions/81193872",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0009",
+        "epoch_second": 1785569373,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 123,
+        "submission_id": 77989822,
+        "submission_url": "https://atcoder.jp/contests/awc0009/submissions/77989822",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0009_d",
+      "problem_name": "Planting Flower Seeds",
+      "problem_url": "https://atcoder.jp/contests/awc0009/tasks/awc0009_d"
+    },
     {
       "after": {
         "contest_id": "awc0169",
