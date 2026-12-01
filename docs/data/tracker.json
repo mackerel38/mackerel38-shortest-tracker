@@ -2,6 +2,75 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "abc467",
+        "epoch_second": 1796089967,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 37,
+        "submission_id": 81208645,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/81208645",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc467",
+        "epoch_second": 1785248412,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 38,
+        "submission_id": 77923910,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/77923910",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc467_c",
+      "problem_name": "Adjacent Sums (easy)",
+      "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_c"
+    },
+    {
+      "after": {
+        "contest_id": "abc467",
+        "epoch_second": 1796089952,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 95,
+        "submission_id": 81208643,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/81208643",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc467",
+        "epoch_second": 1784987428,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 100,
+        "submission_id": 77864795,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/77864795",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc467_d",
+      "problem_name": "Concentric Circles",
+      "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc466",
+        "epoch_second": 1796089815,
+        "language": "dc 1.5.2 (GNU bc 1.08.2)",
+        "length": 61,
+        "submission_id": 81208621,
+        "submission_url": "https://atcoder.jp/contests/abc466/submissions/81208621",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc466",
+        "epoch_second": 1785030110,
+        "language": "Perl (perl 5.38.2)",
+        "length": 80,
+        "submission_id": 77872717,
+        "submission_url": "https://atcoder.jp/contests/abc466/submissions/77872717",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc466_c",
+      "problem_name": "Count Close Pairs ",
+      "problem_url": "https://atcoder.jp/contests/abc466/tasks/abc466_c"
+    },
+    {
+      "after": {
         "contest_id": "awc0015",
         "epoch_second": 1796076685,
         "language": "A言語 (interpreter af48a2a)",
@@ -553,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796082236,
-  "generated_iso": "2026-11-30T23:43:56+00:00",
+  "generated_epoch": 1796127645,
+  "generated_iso": "2026-12-01T12:20:45+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -5713,12 +5782,12 @@
     },
     {
       "acquisition_count": 2,
-      "current_epoch_second": 1785248412,
+      "current_epoch_second": 1796089967,
       "current_language": "Uiua (uiua 0.16.2)",
-      "current_length": 38,
-      "current_submission_id": 77923910,
-      "current_submission_url": "https://atcoder.jp/contests/abc467/submissions/77923910",
-      "current_user_id": "mackerel38",
+      "current_length": 37,
+      "current_submission_id": 81208645,
+      "current_submission_url": "https://atcoder.jp/contests/abc467/submissions/81208645",
+      "current_user_id": "shogo314",
       "first_acquired_epoch": 1784987174,
       "last_acquired_epoch": 1785245039,
       "problem_id": "abc467_c",
@@ -5726,7 +5795,7 @@
       "problem_name": "Adjacent Sums (easy)",
       "problem_title": "E. Adjacent Sums (easy)",
       "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_c",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785248412,
       "target_language": "Uiua (uiua 0.16.2)",
       "target_length": 38,
@@ -7671,12 +7740,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1785030110,
-      "current_language": "Perl (perl 5.38.2)",
-      "current_length": 80,
-      "current_submission_id": 77872717,
-      "current_submission_url": "https://atcoder.jp/contests/abc466/submissions/77872717",
-      "current_user_id": "mackerel38",
+      "current_epoch_second": 1796089815,
+      "current_language": "dc 1.5.2 (GNU bc 1.08.2)",
+      "current_length": 61,
+      "current_submission_id": 81208621,
+      "current_submission_url": "https://atcoder.jp/contests/abc466/submissions/81208621",
+      "current_user_id": "shogo314",
       "first_acquired_epoch": 1785030110,
       "last_acquired_epoch": 1785030110,
       "problem_id": "abc466_c",
@@ -7684,7 +7753,7 @@
       "problem_name": "Count Close Pairs ",
       "problem_title": "E. Count Close Pairs ",
       "problem_url": "https://atcoder.jp/contests/abc466/tasks/abc466_c",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785030110,
       "target_language": "Perl (perl 5.38.2)",
       "target_length": 80,
@@ -8045,12 +8114,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1784987428,
+      "current_epoch_second": 1796089952,
       "current_language": "A言語 (interpreter af48a2a)",
-      "current_length": 100,
-      "current_submission_id": 77864795,
-      "current_submission_url": "https://atcoder.jp/contests/abc467/submissions/77864795",
-      "current_user_id": "mackerel38",
+      "current_length": 95,
+      "current_submission_id": 81208643,
+      "current_submission_url": "https://atcoder.jp/contests/abc467/submissions/81208643",
+      "current_user_id": "shogo314",
       "first_acquired_epoch": 1784987428,
       "last_acquired_epoch": 1784987428,
       "problem_id": "abc467_d",
@@ -8058,7 +8127,7 @@
       "problem_name": "Concentric Circles",
       "problem_title": "G. Concentric Circles",
       "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1784987428,
       "target_language": "A言語 (interpreter af48a2a)",
       "target_length": 100,
@@ -8773,16 +8842,85 @@
   "recommendation_day": "2026-12-01",
   "recommendations": [],
   "summary": {
-    "active_update_count": 24,
+    "active_update_count": 27,
     "ever_held_count": 373,
-    "holding_count": 349,
-    "loss_event_count": 24,
-    "lost_count": 24,
-    "update_log_count": 359,
-    "updated_count": 24
+    "holding_count": 346,
+    "loss_event_count": 27,
+    "lost_count": 27,
+    "update_log_count": 362,
+    "updated_count": 27
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc467",
+        "epoch_second": 1796089967,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 37,
+        "submission_id": 81208645,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/81208645",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc467",
+        "epoch_second": 1785248412,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 38,
+        "submission_id": 77923910,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/77923910",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc467_c",
+      "problem_name": "Adjacent Sums (easy)",
+      "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_c"
+    },
+    {
+      "after": {
+        "contest_id": "abc467",
+        "epoch_second": 1796089952,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 95,
+        "submission_id": 81208643,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/81208643",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc467",
+        "epoch_second": 1784987428,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 100,
+        "submission_id": 77864795,
+        "submission_url": "https://atcoder.jp/contests/abc467/submissions/77864795",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc467_d",
+      "problem_name": "Concentric Circles",
+      "problem_url": "https://atcoder.jp/contests/abc467/tasks/abc467_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc466",
+        "epoch_second": 1796089815,
+        "language": "dc 1.5.2 (GNU bc 1.08.2)",
+        "length": 61,
+        "submission_id": 81208621,
+        "submission_url": "https://atcoder.jp/contests/abc466/submissions/81208621",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc466",
+        "epoch_second": 1785030110,
+        "language": "Perl (perl 5.38.2)",
+        "length": 80,
+        "submission_id": 77872717,
+        "submission_url": "https://atcoder.jp/contests/abc466/submissions/77872717",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc466_c",
+      "problem_name": "Count Close Pairs ",
+      "problem_url": "https://atcoder.jp/contests/abc466/tasks/abc466_c"
+    },
     {
       "after": {
         "contest_id": "awc0015",
