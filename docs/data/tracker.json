@@ -2,6 +2,52 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796076685,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 66,
+        "submission_id": 81207654,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1786324126,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 101,
+        "submission_id": 78268393,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/78268393",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0014",
+        "epoch_second": 1796041800,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 100,
+        "submission_id": 81203447,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0014",
+        "epoch_second": 1786616440,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 106,
+        "submission_id": 78338745,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/78338745",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0014_d",
+      "problem_name": "Round-Trip Delivery",
+      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d"
+    },
+    {
+      "after": {
         "contest_id": "awc0100",
         "epoch_second": 1796007762,
         "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
@@ -507,8 +553,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796035135,
-  "generated_iso": "2026-11-30T10:38:55+00:00",
+  "generated_epoch": 1796082236,
+  "generated_iso": "2026-11-30T23:43:56+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -4105,12 +4151,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1786616440,
+      "current_epoch_second": 1796041800,
       "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 106,
-      "current_submission_id": 78338745,
-      "current_submission_url": "https://atcoder.jp/contests/awc0014/submissions/78338745",
-      "current_user_id": "mackerel38",
+      "current_length": 100,
+      "current_submission_id": 81203447,
+      "current_submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1786616440,
       "last_acquired_epoch": 1786616440,
       "problem_id": "awc0014_d",
@@ -4118,7 +4164,7 @@
       "problem_name": "Round-Trip Delivery",
       "problem_title": "D. Round-Trip Delivery",
       "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1786616440,
       "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
       "target_length": 106,
@@ -4413,12 +4459,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1786324126,
-      "current_language": "Ruby 3.4 (ruby 3.4.5)",
-      "current_length": 101,
-      "current_submission_id": 78268393,
-      "current_submission_url": "https://atcoder.jp/contests/awc0015/submissions/78268393",
-      "current_user_id": "mackerel38",
+      "current_epoch_second": 1796076685,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 66,
+      "current_submission_id": 81207654,
+      "current_submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1786324126,
       "last_acquired_epoch": 1786324126,
       "problem_id": "awc0015_d",
@@ -4426,7 +4472,7 @@
       "problem_name": "Assignment of Cooking Tasks",
       "problem_title": "D. Assignment of Cooking Tasks",
       "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1786324126,
       "target_language": "Ruby 3.4 (ruby 3.4.5)",
       "target_length": 101,
@@ -8724,48 +8770,157 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-11-30",
-  "recommendations": [
-    {
-      "current": {
-        "contest_id": "arc227",
-        "epoch_second": 1786888846,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 234,
-        "submission_id": 78472913,
-        "submission_url": "https://atcoder.jp/contests/arc227/submissions/78472913",
-        "user_id": "negativesquare"
-      },
-      "problem_id": "arc227_a",
-      "problem_name": "Fermat Point of Binary Strings",
-      "problem_url": "https://atcoder.jp/contests/arc227/tasks/arc227_a"
-    },
-    {
-      "current": {
-        "contest_id": "arc229",
-        "epoch_second": 1788625711,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 171,
-        "submission_id": 78987924,
-        "submission_url": "https://atcoder.jp/contests/arc229/submissions/78987924",
-        "user_id": "miztom"
-      },
-      "problem_id": "arc229_c",
-      "problem_name": "Sum of Average 2",
-      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_c"
-    }
-  ],
+  "recommendation_day": "2026-12-01",
+  "recommendations": [],
   "summary": {
-    "active_update_count": 22,
+    "active_update_count": 24,
     "ever_held_count": 373,
-    "holding_count": 351,
-    "loss_event_count": 22,
-    "lost_count": 22,
-    "update_log_count": 353,
-    "updated_count": 22
+    "holding_count": 349,
+    "loss_event_count": 24,
+    "lost_count": 24,
+    "update_log_count": 359,
+    "updated_count": 24
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796076685,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 66,
+        "submission_id": 81207654,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796075706,
+        "language": "Perl (perl 5.38.2)",
+        "length": 80,
+        "submission_id": 81207622,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207622",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796075706,
+        "language": "Perl (perl 5.38.2)",
+        "length": 80,
+        "submission_id": 81207622,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207622",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074696,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 85,
+        "submission_id": 81207585,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207585",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074696,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 85,
+        "submission_id": 81207585,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207585",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074465,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 87,
+        "submission_id": 81207576,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207576",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074465,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 87,
+        "submission_id": 81207576,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207576",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074312,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 100,
+        "submission_id": 81207571,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207571",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796074312,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 100,
+        "submission_id": 81207571,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207571",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1786324126,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 101,
+        "submission_id": 78268393,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/78268393",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0014",
+        "epoch_second": 1796041800,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 100,
+        "submission_id": 81203447,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0014",
+        "epoch_second": 1786616440,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 106,
+        "submission_id": 78338745,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/78338745",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0014_d",
+      "problem_name": "Round-Trip Delivery",
+      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d"
+    },
     {
       "after": {
         "contest_id": "awc0100",
