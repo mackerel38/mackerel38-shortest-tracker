@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0024",
+        "epoch_second": 1796266429,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 113,
+        "submission_id": 81235689,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/81235689",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0024",
+        "epoch_second": 1785542207,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 190,
+        "submission_id": 77982525,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/77982525",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0024_c",
+      "problem_name": "Unique Seats",
+      "problem_url": "https://atcoder.jp/contests/awc0024/tasks/awc0024_c"
+    },
+    {
+      "after": {
         "contest_id": "awc0161",
         "epoch_second": 1796192954,
         "language": "Uiua (uiua 0.16.2)",
@@ -622,8 +645,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796209802,
-  "generated_iso": "2026-12-02T11:10:02+00:00",
+  "generated_epoch": 1796304630,
+  "generated_iso": "2026-12-03T13:30:30+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -4946,12 +4969,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1785542207,
+      "current_epoch_second": 1796266429,
       "current_language": "Ruby 3.4 (ruby 3.4.5)",
-      "current_length": 190,
-      "current_submission_id": 77982525,
-      "current_submission_url": "https://atcoder.jp/contests/awc0024/submissions/77982525",
-      "current_user_id": "mackerel38",
+      "current_length": 113,
+      "current_submission_id": 81235689,
+      "current_submission_url": "https://atcoder.jp/contests/awc0024/submissions/81235689",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1785542207,
       "last_acquired_epoch": 1785542207,
       "problem_id": "awc0024_c",
@@ -4959,7 +4982,7 @@
       "problem_name": "Unique Seats",
       "problem_title": "C. Unique Seats",
       "problem_url": "https://atcoder.jp/contests/awc0024/tasks/awc0024_c",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785542207,
       "target_language": "Ruby 3.4 (ruby 3.4.5)",
       "target_length": 190,
@@ -8839,34 +8862,80 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-02",
+  "recommendation_day": "2026-12-03",
   "recommendations": [
     {
       "current": {
-        "contest_id": "abc430",
-        "epoch_second": 1793927918,
-        "language": "Uiua (uiua 0.16.2)",
-        "length": 100,
-        "submission_id": 80621361,
-        "submission_url": "https://atcoder.jp/contests/abc430/submissions/80621361",
-        "user_id": "shogo314"
+        "contest_id": "abc193",
+        "epoch_second": 1788684357,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 272,
+        "submission_id": 79034918,
+        "submission_url": "https://atcoder.jp/contests/abc193/submissions/79034918",
+        "user_id": "x20"
       },
-      "problem_id": "abc430_f",
-      "problem_name": "Back and Forth Filling ",
-      "problem_url": "https://atcoder.jp/contests/abc430/tasks/abc430_f"
+      "problem_id": "abc193_f",
+      "problem_name": "Zebraness",
+      "problem_url": "https://atcoder.jp/contests/abc193/tasks/abc193_f"
     }
   ],
   "summary": {
-    "active_update_count": 27,
+    "active_update_count": 28,
     "ever_held_count": 373,
-    "holding_count": 346,
-    "loss_event_count": 27,
-    "lost_count": 27,
-    "update_log_count": 364,
-    "updated_count": 27
+    "holding_count": 345,
+    "loss_event_count": 28,
+    "lost_count": 28,
+    "update_log_count": 366,
+    "updated_count": 28
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0024",
+        "epoch_second": 1796266429,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 113,
+        "submission_id": 81235689,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/81235689",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0024",
+        "epoch_second": 1796266217,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 127,
+        "submission_id": 81235650,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/81235650",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0024_c",
+      "problem_name": "Unique Seats",
+      "problem_url": "https://atcoder.jp/contests/awc0024/tasks/awc0024_c"
+    },
+    {
+      "after": {
+        "contest_id": "awc0024",
+        "epoch_second": 1796266217,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 127,
+        "submission_id": 81235650,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/81235650",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0024",
+        "epoch_second": 1785542207,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 190,
+        "submission_id": 77982525,
+        "submission_url": "https://atcoder.jp/contests/awc0024/submissions/77982525",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0024_c",
+      "problem_name": "Unique Seats",
+      "problem_url": "https://atcoder.jp/contests/awc0024/tasks/awc0024_c"
+    },
     {
       "after": {
         "contest_id": "awc0161",
