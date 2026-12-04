@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796355779,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 122,
+        "submission_id": 81248567,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248567",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0026",
+        "epoch_second": 1785481334,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 137,
+        "submission_id": 77969631,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/77969631",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0026_d",
+      "problem_name": "Repainted Wall",
+      "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d"
+    },
+    {
+      "after": {
         "contest_id": "awc0024",
         "epoch_second": 1796266429,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -117,75 +140,6 @@
     },
     {
       "after": {
-        "contest_id": "awc0015",
-        "epoch_second": 1796076685,
-        "language": "A言語 (interpreter af48a2a)",
-        "length": 66,
-        "submission_id": 81207654,
-        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
-        "user_id": "yamadanull"
-      },
-      "before": {
-        "contest_id": "awc0015",
-        "epoch_second": 1786324126,
-        "language": "Ruby 3.4 (ruby 3.4.5)",
-        "length": 101,
-        "submission_id": 78268393,
-        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/78268393",
-        "user_id": "mackerel38"
-      },
-      "problem_id": "awc0015_d",
-      "problem_name": "Assignment of Cooking Tasks",
-      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
-    },
-    {
-      "after": {
-        "contest_id": "awc0014",
-        "epoch_second": 1796041800,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 100,
-        "submission_id": 81203447,
-        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
-        "user_id": "yamadanull"
-      },
-      "before": {
-        "contest_id": "awc0014",
-        "epoch_second": 1786616440,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 106,
-        "submission_id": 78338745,
-        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/78338745",
-        "user_id": "mackerel38"
-      },
-      "problem_id": "awc0014_d",
-      "problem_name": "Round-Trip Delivery",
-      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d"
-    },
-    {
-      "after": {
-        "contest_id": "awc0100",
-        "epoch_second": 1796007762,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 93,
-        "submission_id": 81195679,
-        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
-        "user_id": "yamadanull"
-      },
-      "before": {
-        "contest_id": "awc0100",
-        "epoch_second": 1785222739,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 99,
-        "submission_id": 77915044,
-        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915044",
-        "user_id": "mackerel38"
-      },
-      "problem_id": "awc0100_n",
-      "problem_name": "Stock Price Correction",
-      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n"
-    },
-    {
-      "after": {
         "contest_id": "awc0009",
         "epoch_second": 1795986176,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -252,29 +206,6 @@
       "problem_id": "abc395_c",
       "problem_name": "Shortest Duplicate Subarray",
       "problem_url": "https://atcoder.jp/contests/abc395/tasks/abc395_c"
-    },
-    {
-      "after": {
-        "contest_id": "abc469",
-        "epoch_second": 1793868115,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 108,
-        "submission_id": 80609691,
-        "submission_url": "https://atcoder.jp/contests/abc469/submissions/80609691",
-        "user_id": "shogo314"
-      },
-      "before": {
-        "contest_id": "abc469",
-        "epoch_second": 1785661156,
-        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-        "length": 112,
-        "submission_id": 78071858,
-        "submission_url": "https://atcoder.jp/contests/abc469/submissions/78071858",
-        "user_id": "mackerel38"
-      },
-      "problem_id": "abc469_f",
-      "problem_name": "GCD Maximum Spanning Tree",
-      "problem_url": "https://atcoder.jp/contests/abc469/tasks/abc469_f"
     },
     {
       "after": {
@@ -645,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796304630,
-  "generated_iso": "2026-12-03T13:30:30+00:00",
+  "generated_epoch": 1796372665,
+  "generated_iso": "2026-12-04T08:24:25+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -655,6 +586,358 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796365672,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 209,
+      "current_submission_id": 81250300,
+      "current_submission_url": "https://atcoder.jp/contests/abc473/submissions/81250300",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796362916,
+      "last_acquired_epoch": 1796362916,
+      "problem_id": "abc473_g",
+      "problem_index": "G",
+      "problem_name": "Wipeout",
+      "problem_title": "G. Wipeout",
+      "problem_url": "https://atcoder.jp/contests/abc473/tasks/abc473_g",
+      "status": "holding",
+      "target_epoch_second": 1796365672,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 209,
+      "target_submission_id": 81250300,
+      "target_submission_url": "https://atcoder.jp/contests/abc473/submissions/81250300"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796359905,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 271,
+      "current_submission_id": 81249172,
+      "current_submission_url": "https://atcoder.jp/contests/awc0207/submissions/81249172",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796359905,
+      "last_acquired_epoch": 1796359905,
+      "problem_id": "awc0207_e",
+      "problem_index": "E",
+      "problem_name": "Exhibition Order Jumping Up and Down",
+      "problem_title": "E. Exhibition Order Jumping Up and Down",
+      "problem_url": "https://atcoder.jp/contests/awc0207/tasks/awc0207_e",
+      "status": "holding",
+      "target_epoch_second": 1796359905,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 271,
+      "target_submission_id": 81249172,
+      "target_submission_url": "https://atcoder.jp/contests/awc0207/submissions/81249172"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796359394,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 169,
+      "current_submission_id": 81249074,
+      "current_submission_url": "https://atcoder.jp/contests/abc432/submissions/81249074",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796359394,
+      "last_acquired_epoch": 1796359394,
+      "problem_id": "abc432_g",
+      "problem_index": "G",
+      "problem_name": "Sum of Binom(A, B)",
+      "problem_title": "G. Sum of Binom(A, B)",
+      "problem_url": "https://atcoder.jp/contests/abc432/tasks/abc432_g",
+      "status": "holding",
+      "target_epoch_second": 1796359394,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 169,
+      "target_submission_id": 81249074,
+      "target_submission_url": "https://atcoder.jp/contests/abc432/submissions/81249074"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796358084,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 252,
+      "current_submission_id": 81248884,
+      "current_submission_url": "https://atcoder.jp/contests/abc431/submissions/81248884",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796358084,
+      "last_acquired_epoch": 1796358084,
+      "problem_id": "abc431_e",
+      "problem_index": "H",
+      "problem_name": "Reflection on Grid",
+      "problem_title": "H. Reflection on Grid",
+      "problem_url": "https://atcoder.jp/contests/abc431/tasks/abc431_e",
+      "status": "holding",
+      "target_epoch_second": 1796358084,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 252,
+      "target_submission_id": 81248884,
+      "target_submission_url": "https://atcoder.jp/contests/abc431/submissions/81248884"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796356882,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 285,
+      "current_submission_id": 81248722,
+      "current_submission_url": "https://atcoder.jp/contests/abc441/submissions/81248722",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796356882,
+      "last_acquired_epoch": 1796356882,
+      "problem_id": "abc441_f",
+      "problem_index": "F",
+      "problem_name": "Must Buy",
+      "problem_title": "F. Must Buy",
+      "problem_url": "https://atcoder.jp/contests/abc441/tasks/abc441_f",
+      "status": "holding",
+      "target_epoch_second": 1796356882,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 285,
+      "target_submission_id": 81248722,
+      "target_submission_url": "https://atcoder.jp/contests/abc441/submissions/81248722"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796355101,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 220,
+      "current_submission_id": 81248480,
+      "current_submission_url": "https://atcoder.jp/contests/abc437/submissions/81248480",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796355101,
+      "last_acquired_epoch": 1796355101,
+      "problem_id": "abc437_f",
+      "problem_index": "I",
+      "problem_name": "Manhattan Christmas Tree 2",
+      "problem_title": "I. Manhattan Christmas Tree 2",
+      "problem_url": "https://atcoder.jp/contests/abc437/tasks/abc437_f",
+      "status": "holding",
+      "target_epoch_second": 1796355101,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 220,
+      "target_submission_id": 81248480,
+      "target_submission_url": "https://atcoder.jp/contests/abc437/submissions/81248480"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796354048,
+      "current_language": "Uiua (uiua 0.16.2)",
+      "current_length": 199,
+      "current_submission_id": 81248332,
+      "current_submission_url": "https://atcoder.jp/contests/awc0172/submissions/81248332",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796354048,
+      "last_acquired_epoch": 1796354048,
+      "problem_id": "awc0172_e",
+      "problem_index": "E",
+      "problem_name": "Viewpoints on a Mountain Trail",
+      "problem_title": "E. Viewpoints on a Mountain Trail",
+      "problem_url": "https://atcoder.jp/contests/awc0172/tasks/awc0172_e",
+      "status": "holding",
+      "target_epoch_second": 1796354048,
+      "target_language": "Uiua (uiua 0.16.2)",
+      "target_length": 199,
+      "target_submission_id": 81248332,
+      "target_submission_url": "https://atcoder.jp/contests/awc0172/submissions/81248332"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796353186,
+      "current_language": "Python (PyPy 3.11-v7.3.20)",
+      "current_length": 149,
+      "current_submission_id": 81248217,
+      "current_submission_url": "https://atcoder.jp/contests/awc0002/submissions/81248217",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796353186,
+      "last_acquired_epoch": 1796353186,
+      "problem_id": "awc0002_e",
+      "problem_index": "E",
+      "problem_name": "Assortment of Sweets",
+      "problem_title": "E. Assortment of Sweets",
+      "problem_url": "https://atcoder.jp/contests/awc0002/tasks/awc0002_e",
+      "status": "holding",
+      "target_epoch_second": 1796353186,
+      "target_language": "Python (PyPy 3.11-v7.3.20)",
+      "target_length": 149,
+      "target_submission_id": 81248217,
+      "target_submission_url": "https://atcoder.jp/contests/awc0002/submissions/81248217"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796351708,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 197,
+      "current_submission_id": 81248033,
+      "current_submission_url": "https://atcoder.jp/contests/awc0045/submissions/81248033",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796351708,
+      "last_acquired_epoch": 1796351708,
+      "problem_id": "awc0045_d",
+      "problem_index": "D",
+      "problem_name": "Cell Division",
+      "problem_title": "D. Cell Division",
+      "problem_url": "https://atcoder.jp/contests/awc0045/tasks/awc0045_d",
+      "status": "holding",
+      "target_epoch_second": 1796351708,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 197,
+      "target_submission_id": 81248033,
+      "target_submission_url": "https://atcoder.jp/contests/awc0045/submissions/81248033"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796350725,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 369,
+      "current_submission_id": 81247896,
+      "current_submission_url": "https://atcoder.jp/contests/abc438/submissions/81247896",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796350725,
+      "last_acquired_epoch": 1796350725,
+      "problem_id": "abc438_f",
+      "problem_index": "I",
+      "problem_name": "Sum of Mex",
+      "problem_title": "I. Sum of Mex",
+      "problem_url": "https://atcoder.jp/contests/abc438/tasks/abc438_f",
+      "status": "holding",
+      "target_epoch_second": 1796350725,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 369,
+      "target_submission_id": 81247896,
+      "target_submission_url": "https://atcoder.jp/contests/abc438/submissions/81247896"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796352949,
+      "current_language": "Uiua (uiua 0.16.2)",
+      "current_length": 40,
+      "current_submission_id": 81248196,
+      "current_submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/81248196",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796346398,
+      "last_acquired_epoch": 1796346398,
+      "problem_id": "joig2023_b",
+      "problem_index": "B",
+      "problem_name": "絶対階差数列 (Sequence of Absolute Differences)",
+      "problem_title": "B. 絶対階差数列 (Sequence of Absolute Differences)",
+      "problem_url": "https://atcoder.jp/contests/joig2023-open/tasks/joig2023_b",
+      "status": "holding",
+      "target_epoch_second": 1796352949,
+      "target_language": "Uiua (uiua 0.16.2)",
+      "target_length": 40,
+      "target_submission_id": 81248196,
+      "target_submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/81248196"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796352378,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 38,
+      "current_submission_id": 81248119,
+      "current_submission_url": "https://atcoder.jp/contests/abc405/submissions/81248119",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796344963,
+      "last_acquired_epoch": 1796344963,
+      "problem_id": "abc405_a",
+      "problem_index": "B",
+      "problem_name": "Is it rated?",
+      "problem_title": "B. Is it rated?",
+      "problem_url": "https://atcoder.jp/contests/abc405/tasks/abc405_a",
+      "status": "holding",
+      "target_epoch_second": 1796352378,
+      "target_language": "A言語 (interpreter af48a2a)",
+      "target_length": 38,
+      "target_submission_id": 81248119,
+      "target_submission_url": "https://atcoder.jp/contests/abc405/submissions/81248119"
+    },
+    {
+      "acquisition_count": 2,
+      "current_epoch_second": 1796341520,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 64,
+      "current_submission_id": 81246958,
+      "current_submission_url": "https://atcoder.jp/contests/awc0015/submissions/81246958",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1786324126,
+      "last_acquired_epoch": 1796341520,
+      "problem_id": "awc0015_d",
+      "problem_index": "D",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_title": "D. Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d",
+      "status": "holding",
+      "target_epoch_second": 1796341520,
+      "target_language": "A言語 (interpreter af48a2a)",
+      "target_length": 64,
+      "target_submission_id": 81246958,
+      "target_submission_url": "https://atcoder.jp/contests/awc0015/submissions/81246958"
+    },
+    {
+      "acquisition_count": 2,
+      "current_epoch_second": 1796341215,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 88,
+      "current_submission_id": 81246934,
+      "current_submission_url": "https://atcoder.jp/contests/awc0100/submissions/81246934",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1785222739,
+      "last_acquired_epoch": 1796341215,
+      "problem_id": "awc0100_n",
+      "problem_index": "N",
+      "problem_name": "Stock Price Correction",
+      "problem_title": "N. Stock Price Correction",
+      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n",
+      "status": "holding",
+      "target_epoch_second": 1796341215,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 88,
+      "target_submission_id": 81246934,
+      "target_submission_url": "https://atcoder.jp/contests/awc0100/submissions/81246934"
+    },
+    {
+      "acquisition_count": 2,
+      "current_epoch_second": 1796340412,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 106,
+      "current_submission_id": 81246887,
+      "current_submission_url": "https://atcoder.jp/contests/abc469/submissions/81246887",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1785643951,
+      "last_acquired_epoch": 1796340412,
+      "problem_id": "abc469_f",
+      "problem_index": "F",
+      "problem_name": "GCD Maximum Spanning Tree",
+      "problem_title": "F. GCD Maximum Spanning Tree",
+      "problem_url": "https://atcoder.jp/contests/abc469/tasks/abc469_f",
+      "status": "holding",
+      "target_epoch_second": 1796340412,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 106,
+      "target_submission_id": 81246887,
+      "target_submission_url": "https://atcoder.jp/contests/abc469/submissions/81246887"
+    },
+    {
+      "acquisition_count": 2,
+      "current_epoch_second": 1796336120,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 96,
+      "current_submission_id": 81246691,
+      "current_submission_url": "https://atcoder.jp/contests/awc0014/submissions/81246691",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1786616440,
+      "last_acquired_epoch": 1796336120,
+      "problem_id": "awc0014_d",
+      "problem_index": "D",
+      "problem_name": "Round-Trip Delivery",
+      "problem_title": "D. Round-Trip Delivery",
+      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d",
+      "status": "holding",
+      "target_epoch_second": 1796336120,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 96,
+      "target_submission_id": 81246691,
+      "target_submission_url": "https://atcoder.jp/contests/awc0014/submissions/81246691"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1795759714,
@@ -4243,28 +4526,6 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1796041800,
-      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 100,
-      "current_submission_id": 81203447,
-      "current_submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
-      "current_user_id": "yamadanull",
-      "first_acquired_epoch": 1786616440,
-      "last_acquired_epoch": 1786616440,
-      "problem_id": "awc0014_d",
-      "problem_index": "D",
-      "problem_name": "Round-Trip Delivery",
-      "problem_title": "D. Round-Trip Delivery",
-      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d",
-      "status": "updated",
-      "target_epoch_second": 1786616440,
-      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "target_length": 106,
-      "target_submission_id": 78338745,
-      "target_submission_url": "https://atcoder.jp/contests/awc0014/submissions/78338745"
-    },
-    {
-      "acquisition_count": 1,
       "current_epoch_second": 1786615952,
       "current_language": "AWK (GNU awk 5.2.1)",
       "current_length": 76,
@@ -4551,28 +4812,6 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1796076685,
-      "current_language": "A言語 (interpreter af48a2a)",
-      "current_length": 66,
-      "current_submission_id": 81207654,
-      "current_submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
-      "current_user_id": "yamadanull",
-      "first_acquired_epoch": 1786324126,
-      "last_acquired_epoch": 1786324126,
-      "problem_id": "awc0015_d",
-      "problem_index": "D",
-      "problem_name": "Assignment of Cooking Tasks",
-      "problem_title": "D. Assignment of Cooking Tasks",
-      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d",
-      "status": "updated",
-      "target_epoch_second": 1786324126,
-      "target_language": "Ruby 3.4 (ruby 3.4.5)",
-      "target_length": 101,
-      "target_submission_id": 78268393,
-      "target_submission_url": "https://atcoder.jp/contests/awc0015/submissions/78268393"
-    },
-    {
-      "acquisition_count": 1,
       "current_epoch_second": 1785758275,
       "current_language": "Perl (perl 5.38.2)",
       "current_length": 71,
@@ -4724,28 +4963,6 @@
       "target_length": 558,
       "target_submission_id": 78073368,
       "target_submission_url": "https://atcoder.jp/contests/abc469/submissions/78073368"
-    },
-    {
-      "acquisition_count": 1,
-      "current_epoch_second": 1793868115,
-      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 108,
-      "current_submission_id": 80609691,
-      "current_submission_url": "https://atcoder.jp/contests/abc469/submissions/80609691",
-      "current_user_id": "shogo314",
-      "first_acquired_epoch": 1785643951,
-      "last_acquired_epoch": 1785643951,
-      "problem_id": "abc469_f",
-      "problem_index": "F",
-      "problem_name": "GCD Maximum Spanning Tree",
-      "problem_title": "F. GCD Maximum Spanning Tree",
-      "problem_url": "https://atcoder.jp/contests/abc469/tasks/abc469_f",
-      "status": "updated",
-      "target_epoch_second": 1785661156,
-      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "target_length": 112,
-      "target_submission_id": 78071858,
-      "target_submission_url": "https://atcoder.jp/contests/abc469/submissions/78071858"
     },
     {
       "acquisition_count": 1,
@@ -5255,12 +5472,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1785481334,
+      "current_epoch_second": 1796355779,
       "current_language": "Ruby 3.4 (ruby 3.4.5)",
-      "current_length": 137,
-      "current_submission_id": 77969631,
-      "current_submission_url": "https://atcoder.jp/contests/awc0026/submissions/77969631",
-      "current_user_id": "mackerel38",
+      "current_length": 122,
+      "current_submission_id": 81248567,
+      "current_submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248567",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1785481334,
       "last_acquired_epoch": 1785481334,
       "problem_id": "awc0026_d",
@@ -5268,7 +5485,7 @@
       "problem_name": "Repainted Wall",
       "problem_title": "D. Repainted Wall",
       "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1785481334,
       "target_language": "Ruby 3.4 (ruby 3.4.5)",
       "target_length": 137,
@@ -6022,28 +6239,6 @@
       "target_length": 692,
       "target_submission_id": 77915289,
       "target_submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915289"
-    },
-    {
-      "acquisition_count": 1,
-      "current_epoch_second": 1796007762,
-      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 93,
-      "current_submission_id": 81195679,
-      "current_submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
-      "current_user_id": "yamadanull",
-      "first_acquired_epoch": 1785222739,
-      "last_acquired_epoch": 1785222739,
-      "problem_id": "awc0100_n",
-      "problem_index": "N",
-      "problem_name": "Stock Price Correction",
-      "problem_title": "N. Stock Price Correction",
-      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n",
-      "status": "updated",
-      "target_epoch_second": 1785222739,
-      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "target_length": 99,
-      "target_submission_id": 77915044,
-      "target_submission_url": "https://atcoder.jp/contests/awc0100/submissions/77915044"
     },
     {
       "acquisition_count": 1,
@@ -8862,34 +9057,591 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-03",
+  "recommendation_day": "2026-12-04",
   "recommendations": [
     {
       "current": {
-        "contest_id": "abc193",
-        "epoch_second": 1788684357,
-        "language": "C++23 (GCC 15.2.0)",
-        "length": 272,
-        "submission_id": 79034918,
-        "submission_url": "https://atcoder.jp/contests/abc193/submissions/79034918",
-        "user_id": "x20"
+        "contest_id": "abc377",
+        "epoch_second": 1793532089,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 196,
+        "submission_id": 80544252,
+        "submission_url": "https://atcoder.jp/contests/abc377/submissions/80544252",
+        "user_id": "negativesquare"
       },
-      "problem_id": "abc193_f",
-      "problem_name": "Zebraness",
-      "problem_url": "https://atcoder.jp/contests/abc193/tasks/abc193_f"
+      "problem_id": "abc377_c",
+      "problem_name": "Avoid Knight Attack",
+      "problem_url": "https://atcoder.jp/contests/abc377/tasks/abc377_c"
+    },
+    {
+      "current": {
+        "contest_id": "abc398",
+        "epoch_second": 1787036334,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 451,
+        "submission_id": 78503215,
+        "submission_url": "https://atcoder.jp/contests/abc398/submissions/78503215",
+        "user_id": "YY0707"
+      },
+      "problem_id": "abc398_g",
+      "problem_name": "Not Only Tree Game",
+      "problem_url": "https://atcoder.jp/contests/abc398/tasks/abc398_g"
+    },
+    {
+      "current": {
+        "contest_id": "joi2022ho",
+        "epoch_second": 1795338700,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 1465,
+        "submission_id": 81030218,
+        "submission_url": "https://atcoder.jp/contests/joi2022ho/submissions/81030218",
+        "user_id": "hamu_chan"
+      },
+      "problem_id": "joi2022ho_d",
+      "problem_name": "鉄道旅行 2 (Railway Trip 2)",
+      "problem_url": "https://atcoder.jp/contests/joi2022ho/tasks/joi2022ho_d"
     }
   ],
   "summary": {
-    "active_update_count": 28,
-    "ever_held_count": 373,
-    "holding_count": 345,
-    "loss_event_count": 28,
-    "lost_count": 28,
-    "update_log_count": 366,
-    "updated_count": 28
+    "active_update_count": 25,
+    "ever_held_count": 385,
+    "holding_count": 360,
+    "loss_event_count": 25,
+    "lost_count": 25,
+    "update_log_count": 389,
+    "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc473",
+        "epoch_second": 1796365672,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 209,
+        "submission_id": 81250300,
+        "submission_url": "https://atcoder.jp/contests/abc473/submissions/81250300",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc473",
+        "epoch_second": 1796362916,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 211,
+        "submission_id": 81249686,
+        "submission_url": "https://atcoder.jp/contests/abc473/submissions/81249686",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc473_g",
+      "problem_name": "Wipeout",
+      "problem_url": "https://atcoder.jp/contests/abc473/tasks/abc473_g"
+    },
+    {
+      "after": {
+        "contest_id": "abc473",
+        "epoch_second": 1796362916,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 211,
+        "submission_id": 81249686,
+        "submission_url": "https://atcoder.jp/contests/abc473/submissions/81249686",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc473",
+        "epoch_second": null,
+        "language": null,
+        "length": 277,
+        "submission_id": 80550876,
+        "submission_url": "https://atcoder.jp/contests/abc473/submissions/80550876",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc473_g",
+      "problem_name": "Wipeout",
+      "problem_url": "https://atcoder.jp/contests/abc473/tasks/abc473_g"
+    },
+    {
+      "after": {
+        "contest_id": "awc0207",
+        "epoch_second": 1796359905,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 271,
+        "submission_id": 81249172,
+        "submission_url": "https://atcoder.jp/contests/awc0207/submissions/81249172",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0207",
+        "epoch_second": null,
+        "language": null,
+        "length": 273,
+        "submission_id": 81074676,
+        "submission_url": "https://atcoder.jp/contests/awc0207/submissions/81074676",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0207_e",
+      "problem_name": "Exhibition Order Jumping Up and Down",
+      "problem_url": "https://atcoder.jp/contests/awc0207/tasks/awc0207_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc432",
+        "epoch_second": 1796359394,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 169,
+        "submission_id": 81249074,
+        "submission_url": "https://atcoder.jp/contests/abc432/submissions/81249074",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc432",
+        "epoch_second": null,
+        "language": null,
+        "length": 186,
+        "submission_id": 71006126,
+        "submission_url": "https://atcoder.jp/contests/abc432/submissions/71006126",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc432_g",
+      "problem_name": "Sum of Binom(A, B)",
+      "problem_url": "https://atcoder.jp/contests/abc432/tasks/abc432_g"
+    },
+    {
+      "after": {
+        "contest_id": "abc431",
+        "epoch_second": 1796358084,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 252,
+        "submission_id": 81248884,
+        "submission_url": "https://atcoder.jp/contests/abc431/submissions/81248884",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc431",
+        "epoch_second": 1793927451,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 280,
+        "submission_id": 80621292,
+        "submission_url": "https://atcoder.jp/contests/abc431/submissions/80621292",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc431_e",
+      "problem_name": "Reflection on Grid",
+      "problem_url": "https://atcoder.jp/contests/abc431/tasks/abc431_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc441",
+        "epoch_second": 1796356882,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 285,
+        "submission_id": 81248722,
+        "submission_url": "https://atcoder.jp/contests/abc441/submissions/81248722",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc441",
+        "epoch_second": null,
+        "language": null,
+        "length": 308,
+        "submission_id": 73567114,
+        "submission_url": "https://atcoder.jp/contests/abc441/submissions/73567114",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc441_f",
+      "problem_name": "Must Buy",
+      "problem_url": "https://atcoder.jp/contests/abc441/tasks/abc441_f"
+    },
+    {
+      "after": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796355779,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 122,
+        "submission_id": 81248567,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248567",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796355722,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 124,
+        "submission_id": 81248555,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248555",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0026_d",
+      "problem_name": "Repainted Wall",
+      "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796355722,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 124,
+        "submission_id": 81248555,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248555",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796352378,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 128,
+        "submission_id": 81248120,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248120",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0026_d",
+      "problem_name": "Repainted Wall",
+      "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc437",
+        "epoch_second": 1796355101,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 220,
+        "submission_id": 81248480,
+        "submission_url": "https://atcoder.jp/contests/abc437/submissions/81248480",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc437",
+        "epoch_second": 1794905997,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 222,
+        "submission_id": 80904235,
+        "submission_url": "https://atcoder.jp/contests/abc437/submissions/80904235",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc437_f",
+      "problem_name": "Manhattan Christmas Tree 2",
+      "problem_url": "https://atcoder.jp/contests/abc437/tasks/abc437_f"
+    },
+    {
+      "after": {
+        "contest_id": "awc0172",
+        "epoch_second": 1796354048,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 199,
+        "submission_id": 81248332,
+        "submission_url": "https://atcoder.jp/contests/awc0172/submissions/81248332",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0172",
+        "epoch_second": 1792995567,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 200,
+        "submission_id": 80402660,
+        "submission_url": "https://atcoder.jp/contests/awc0172/submissions/80402660",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0172_e",
+      "problem_name": "Viewpoints on a Mountain Trail",
+      "problem_url": "https://atcoder.jp/contests/awc0172/tasks/awc0172_e"
+    },
+    {
+      "after": {
+        "contest_id": "awc0002",
+        "epoch_second": 1796353186,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 149,
+        "submission_id": 81248217,
+        "submission_url": "https://atcoder.jp/contests/awc0002/submissions/81248217",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0002",
+        "epoch_second": null,
+        "language": null,
+        "length": 153,
+        "submission_id": 74812641,
+        "submission_url": "https://atcoder.jp/contests/awc0002/submissions/74812641",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0002_e",
+      "problem_name": "Assortment of Sweets",
+      "problem_url": "https://atcoder.jp/contests/awc0002/tasks/awc0002_e"
+    },
+    {
+      "after": {
+        "contest_id": "joig2023-open",
+        "epoch_second": 1796352949,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 40,
+        "submission_id": 81248196,
+        "submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/81248196",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "joig2023-open",
+        "epoch_second": 1796346398,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 41,
+        "submission_id": 81247405,
+        "submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/81247405",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "joig2023_b",
+      "problem_name": "絶対階差数列 (Sequence of Absolute Differences)",
+      "problem_url": "https://atcoder.jp/contests/joig2023-open/tasks/joig2023_b"
+    },
+    {
+      "after": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796352378,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 128,
+        "submission_id": 81248120,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248120",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796352065,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 132,
+        "submission_id": 81248082,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248082",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0026_d",
+      "problem_name": "Repainted Wall",
+      "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc405",
+        "epoch_second": 1796352378,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 38,
+        "submission_id": 81248119,
+        "submission_url": "https://atcoder.jp/contests/abc405/submissions/81248119",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc405",
+        "epoch_second": 1796344963,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 45,
+        "submission_id": 81247240,
+        "submission_url": "https://atcoder.jp/contests/abc405/submissions/81247240",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc405_a",
+      "problem_name": "Is it rated?",
+      "problem_url": "https://atcoder.jp/contests/abc405/tasks/abc405_a"
+    },
+    {
+      "after": {
+        "contest_id": "awc0026",
+        "epoch_second": 1796352065,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 132,
+        "submission_id": 81248082,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/81248082",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "awc0026",
+        "epoch_second": 1785481334,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 137,
+        "submission_id": 77969631,
+        "submission_url": "https://atcoder.jp/contests/awc0026/submissions/77969631",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "awc0026_d",
+      "problem_name": "Repainted Wall",
+      "problem_url": "https://atcoder.jp/contests/awc0026/tasks/awc0026_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0045",
+        "epoch_second": 1796351708,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 197,
+        "submission_id": 81248033,
+        "submission_url": "https://atcoder.jp/contests/awc0045/submissions/81248033",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0045",
+        "epoch_second": null,
+        "language": null,
+        "length": 217,
+        "submission_id": 74811083,
+        "submission_url": "https://atcoder.jp/contests/awc0045/submissions/74811083",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0045_d",
+      "problem_name": "Cell Division",
+      "problem_url": "https://atcoder.jp/contests/awc0045/tasks/awc0045_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc438",
+        "epoch_second": 1796350725,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 369,
+        "submission_id": 81247896,
+        "submission_url": "https://atcoder.jp/contests/abc438/submissions/81247896",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc438",
+        "epoch_second": null,
+        "language": null,
+        "length": 536,
+        "submission_id": 72058150,
+        "submission_url": "https://atcoder.jp/contests/abc438/submissions/72058150",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc438_f",
+      "problem_name": "Sum of Mex",
+      "problem_url": "https://atcoder.jp/contests/abc438/tasks/abc438_f"
+    },
+    {
+      "after": {
+        "contest_id": "joig2023-open",
+        "epoch_second": 1796346398,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 41,
+        "submission_id": 81247405,
+        "submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/81247405",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "joig2023-open",
+        "epoch_second": null,
+        "language": null,
+        "length": 42,
+        "submission_id": 38250476,
+        "submission_url": "https://atcoder.jp/contests/joig2023-open/submissions/38250476",
+        "user_id": "climpet"
+      },
+      "problem_id": "joig2023_b",
+      "problem_name": "絶対階差数列 (Sequence of Absolute Differences)",
+      "problem_url": "https://atcoder.jp/contests/joig2023-open/tasks/joig2023_b"
+    },
+    {
+      "after": {
+        "contest_id": "abc405",
+        "epoch_second": 1796344963,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 45,
+        "submission_id": 81247240,
+        "submission_url": "https://atcoder.jp/contests/abc405/submissions/81247240",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc405",
+        "epoch_second": null,
+        "language": null,
+        "length": 47,
+        "submission_id": 66453530,
+        "submission_url": "https://atcoder.jp/contests/abc405/submissions/66453530",
+        "user_id": "Fleur"
+      },
+      "problem_id": "abc405_a",
+      "problem_name": "Is it rated?",
+      "problem_url": "https://atcoder.jp/contests/abc405/tasks/abc405_a"
+    },
+    {
+      "after": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796341520,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 64,
+        "submission_id": 81246958,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81246958",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0015",
+        "epoch_second": 1796076685,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 66,
+        "submission_id": 81207654,
+        "submission_url": "https://atcoder.jp/contests/awc0015/submissions/81207654",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0015_d",
+      "problem_name": "Assignment of Cooking Tasks",
+      "problem_url": "https://atcoder.jp/contests/awc0015/tasks/awc0015_d"
+    },
+    {
+      "after": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796341215,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 88,
+        "submission_id": 81246934,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81246934",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0100",
+        "epoch_second": 1796007762,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 93,
+        "submission_id": 81195679,
+        "submission_url": "https://atcoder.jp/contests/awc0100/submissions/81195679",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0100_n",
+      "problem_name": "Stock Price Correction",
+      "problem_url": "https://atcoder.jp/contests/awc0100/tasks/awc0100_n"
+    },
+    {
+      "after": {
+        "contest_id": "abc469",
+        "epoch_second": 1796340412,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 106,
+        "submission_id": 81246887,
+        "submission_url": "https://atcoder.jp/contests/abc469/submissions/81246887",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc469",
+        "epoch_second": 1793868115,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 108,
+        "submission_id": 80609691,
+        "submission_url": "https://atcoder.jp/contests/abc469/submissions/80609691",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc469_f",
+      "problem_name": "GCD Maximum Spanning Tree",
+      "problem_url": "https://atcoder.jp/contests/abc469/tasks/abc469_f"
+    },
+    {
+      "after": {
+        "contest_id": "awc0014",
+        "epoch_second": 1796336120,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 96,
+        "submission_id": 81246691,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/81246691",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0014",
+        "epoch_second": 1796041800,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 100,
+        "submission_id": 81203447,
+        "submission_url": "https://atcoder.jp/contests/awc0014/submissions/81203447",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0014_d",
+      "problem_name": "Round-Trip Delivery",
+      "problem_url": "https://atcoder.jp/contests/awc0014/tasks/awc0014_d"
+    },
     {
       "after": {
         "contest_id": "awc0024",
