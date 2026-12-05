@@ -23842,11 +23842,11 @@
     },
     "abc476_e": {
       "contest_id": "abc476",
-      "epoch_second": 1793250261,
+      "epoch_second": 1796414710,
       "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "length": 212,
-      "submission_id": 80455658,
-      "user_id": "shogo314"
+      "length": 208,
+      "submission_id": 81258666,
+      "user_id": "mackerel38"
     },
     "abc476_f": {
       "contest_id": "abc476",
@@ -80926,6 +80926,16 @@
       "target_length": 166,
       "target_submission_id": 79445247
     },
+    "abc476_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796414710,
+      "last_acquired_epoch": 1796414710,
+      "target_contest_id": "abc476",
+      "target_epoch_second": 1796414710,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 208,
+      "target_submission_id": 81258666
+    },
     "abc478_b": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1791496720,
@@ -83988,7 +83998,7 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1796404697,
+  "last_checked_epoch": 1796429045,
   "recommendation_day": "2026-12-05",
   "recommendations": [
     "arc229_c"
@@ -106825,6 +106835,10 @@
     "81257118": {
       "epoch_second": 1796396383,
       "language": "Uiua (uiua 0.16.2)"
+    },
+    "81258666": {
+      "epoch_second": 1796414710,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
     }
   },
   "target_language_index_complete": true,
@@ -109352,6 +109366,9 @@
     ],
     "abc476_d": [
       "Ruby 3.4 (ruby 3.4.5)",
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    ],
+    "abc476_e": [
       "cLay (cLay 20250308-1 (GCC 15.2.0))"
     ],
     "abc477_a": [
@@ -112372,6 +112389,7 @@
     "abc476_d:79445247",
     "abc476_d:80455821",
     "abc476_d:80459021",
+    "abc476_e:81258666",
     "abc478_b:79868566",
     "abc478_c:79868476",
     "abc478_d:79868457",
@@ -120126,6 +120144,25 @@
         "user_id": "shogo314"
       },
       "problem_id": "awc0204_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc476",
+        "epoch_second": 1796414710,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 208,
+        "submission_id": 81258666,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc476",
+        "epoch_second": 1793250261,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 212,
+        "submission_id": 80455658,
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc476_e"
     }
   ],
   "version": 2
