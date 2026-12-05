@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796489807,
-  "generated_iso": "2026-12-05T16:56:47+00:00",
+  "generated_epoch": 1796511691,
+  "generated_iso": "2026-12-05T23:01:31+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -586,6 +586,28 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796504997,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 117,
+      "current_submission_id": 81326996,
+      "current_submission_url": "https://atcoder.jp/contests/abc480/submissions/81326996",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796504997,
+      "last_acquired_epoch": 1796504997,
+      "problem_id": "abc480_f",
+      "problem_index": "F",
+      "problem_name": "Cake Cutting",
+      "problem_title": "F. Cake Cutting",
+      "problem_url": "https://atcoder.jp/contests/abc480/tasks/abc480_f",
+      "status": "holding",
+      "target_epoch_second": 1796504997,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 117,
+      "target_submission_id": 81326996,
+      "target_submission_url": "https://atcoder.jp/contests/abc480/submissions/81326996"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1796459226,
@@ -9368,15 +9390,38 @@
   ],
   "summary": {
     "active_update_count": 25,
-    "ever_held_count": 397,
-    "holding_count": 372,
+    "ever_held_count": 398,
+    "holding_count": 373,
     "loss_event_count": 25,
     "lost_count": 25,
-    "update_log_count": 401,
+    "update_log_count": 402,
     "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc480",
+        "epoch_second": 1796504997,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 117,
+        "submission_id": 81326996,
+        "submission_url": "https://atcoder.jp/contests/abc480/submissions/81326996",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc480",
+        "epoch_second": 1793078739,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 120,
+        "submission_id": 80420511,
+        "submission_url": "https://atcoder.jp/contests/abc480/submissions/80420511",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc480_f",
+      "problem_name": "Cake Cutting",
+      "problem_url": "https://atcoder.jp/contests/abc480/tasks/abc480_f"
+    },
     {
       "after": {
         "contest_id": "abc479",
