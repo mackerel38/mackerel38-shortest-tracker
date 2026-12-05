@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796429045,
-  "generated_iso": "2026-12-05T00:04:05+00:00",
+  "generated_epoch": 1796457192,
+  "generated_iso": "2026-12-05T07:53:12+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -586,6 +586,116 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796444908,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 197,
+      "current_submission_id": 81262127,
+      "current_submission_url": "https://atcoder.jp/contests/awc0187/submissions/81262127",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796444908,
+      "last_acquired_epoch": 1796444908,
+      "problem_id": "awc0187_e",
+      "problem_index": "E",
+      "problem_name": "Shopping Street Sales Survey",
+      "problem_title": "E. Shopping Street Sales Survey",
+      "problem_url": "https://atcoder.jp/contests/awc0187/tasks/awc0187_e",
+      "status": "holding",
+      "target_epoch_second": 1796444908,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 197,
+      "target_submission_id": 81262127,
+      "target_submission_url": "https://atcoder.jp/contests/awc0187/submissions/81262127"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796444011,
+      "current_language": "Uiua (uiua 0.16.2)",
+      "current_length": 176,
+      "current_submission_id": 81262004,
+      "current_submission_url": "https://atcoder.jp/contests/abc433/submissions/81262004",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796444011,
+      "last_acquired_epoch": 1796444011,
+      "problem_id": "abc433_e",
+      "problem_index": "H",
+      "problem_name": "Max Matrix 2",
+      "problem_title": "H. Max Matrix 2",
+      "problem_url": "https://atcoder.jp/contests/abc433/tasks/abc433_e",
+      "status": "holding",
+      "target_epoch_second": 1796444011,
+      "target_language": "Uiua (uiua 0.16.2)",
+      "target_length": 176,
+      "target_submission_id": 81262004,
+      "target_submission_url": "https://atcoder.jp/contests/abc433/submissions/81262004"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796442089,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 213,
+      "current_submission_id": 81261639,
+      "current_submission_url": "https://atcoder.jp/contests/abc432/submissions/81261639",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796442089,
+      "last_acquired_epoch": 1796442089,
+      "problem_id": "abc432_e",
+      "problem_index": "H",
+      "problem_name": "Clamp",
+      "problem_title": "H. Clamp",
+      "problem_url": "https://atcoder.jp/contests/abc432/tasks/abc432_e",
+      "status": "holding",
+      "target_epoch_second": 1796442089,
+      "target_language": "A言語 (interpreter af48a2a)",
+      "target_length": 213,
+      "target_submission_id": 81261639,
+      "target_submission_url": "https://atcoder.jp/contests/abc432/submissions/81261639"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796440889,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 211,
+      "current_submission_id": 81261397,
+      "current_submission_url": "https://atcoder.jp/contests/abc472/submissions/81261397",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796440889,
+      "last_acquired_epoch": 1796440889,
+      "problem_id": "abc472_f",
+      "problem_index": "F",
+      "problem_name": "Centroid of a Slice",
+      "problem_title": "F. Centroid of a Slice",
+      "problem_url": "https://atcoder.jp/contests/abc472/tasks/abc472_f",
+      "status": "holding",
+      "target_epoch_second": 1796440889,
+      "target_language": "A言語 (interpreter af48a2a)",
+      "target_length": 211,
+      "target_submission_id": 81261397,
+      "target_submission_url": "https://atcoder.jp/contests/abc472/submissions/81261397"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796438647,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 207,
+      "current_submission_id": 81260907,
+      "current_submission_url": "https://atcoder.jp/contests/awc0195/submissions/81260907",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796438647,
+      "last_acquired_epoch": 1796438647,
+      "problem_id": "awc0195_e",
+      "problem_index": "E",
+      "problem_name": "Choosing Pairs",
+      "problem_title": "E. Choosing Pairs",
+      "problem_url": "https://atcoder.jp/contests/awc0195/tasks/awc0195_e",
+      "status": "holding",
+      "target_epoch_second": 1796438647,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 207,
+      "target_submission_id": 81260907,
+      "target_submission_url": "https://atcoder.jp/contests/awc0195/submissions/81260907"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1796414710,
@@ -9164,15 +9274,130 @@
   ],
   "summary": {
     "active_update_count": 25,
-    "ever_held_count": 389,
-    "holding_count": 364,
+    "ever_held_count": 394,
+    "holding_count": 369,
     "loss_event_count": 25,
     "lost_count": 25,
-    "update_log_count": 393,
+    "update_log_count": 398,
     "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "awc0187",
+        "epoch_second": 1796444908,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 197,
+        "submission_id": 81262127,
+        "submission_url": "https://atcoder.jp/contests/awc0187/submissions/81262127",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0187",
+        "epoch_second": 1793101786,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 198,
+        "submission_id": 80427891,
+        "submission_url": "https://atcoder.jp/contests/awc0187/submissions/80427891",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0187_e",
+      "problem_name": "Shopping Street Sales Survey",
+      "problem_url": "https://atcoder.jp/contests/awc0187/tasks/awc0187_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc433",
+        "epoch_second": 1796444011,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 176,
+        "submission_id": 81262004,
+        "submission_url": "https://atcoder.jp/contests/abc433/submissions/81262004",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc433",
+        "epoch_second": 1793989086,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 200,
+        "submission_id": 80636298,
+        "submission_url": "https://atcoder.jp/contests/abc433/submissions/80636298",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc433_e",
+      "problem_name": "Max Matrix 2",
+      "problem_url": "https://atcoder.jp/contests/abc433/tasks/abc433_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc432",
+        "epoch_second": 1796442089,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 213,
+        "submission_id": 81261639,
+        "submission_url": "https://atcoder.jp/contests/abc432/submissions/81261639",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc432",
+        "epoch_second": null,
+        "language": null,
+        "length": 216,
+        "submission_id": 80737499,
+        "submission_url": "https://atcoder.jp/contests/abc432/submissions/80737499",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc432_e",
+      "problem_name": "Clamp",
+      "problem_url": "https://atcoder.jp/contests/abc432/tasks/abc432_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc472",
+        "epoch_second": 1796440889,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 211,
+        "submission_id": 81261397,
+        "submission_url": "https://atcoder.jp/contests/abc472/submissions/81261397",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc472",
+        "epoch_second": 1793570515,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 222,
+        "submission_id": 80550869,
+        "submission_url": "https://atcoder.jp/contests/abc472/submissions/80550869",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc472_f",
+      "problem_name": "Centroid of a Slice",
+      "problem_url": "https://atcoder.jp/contests/abc472/tasks/abc472_f"
+    },
+    {
+      "after": {
+        "contest_id": "awc0195",
+        "epoch_second": 1796438647,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 207,
+        "submission_id": 81260907,
+        "submission_url": "https://atcoder.jp/contests/awc0195/submissions/81260907",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "awc0195",
+        "epoch_second": 1793967994,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 209,
+        "submission_id": 80631471,
+        "submission_url": "https://atcoder.jp/contests/awc0195/submissions/80631471",
+        "user_id": "shogo314"
+      },
+      "problem_id": "awc0195_e",
+      "problem_name": "Choosing Pairs",
+      "problem_url": "https://atcoder.jp/contests/awc0195/tasks/awc0195_e"
+    },
     {
       "after": {
         "contest_id": "abc476",
