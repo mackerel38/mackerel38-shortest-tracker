@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796511691,
-  "generated_iso": "2026-12-05T23:01:31+00:00",
+  "generated_epoch": 1796529509,
+  "generated_iso": "2026-12-06T03:58:29+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -586,6 +586,160 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796528963,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 140,
+      "current_submission_id": 81330256,
+      "current_submission_url": "https://atcoder.jp/contests/abc131/submissions/81330256",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796528963,
+      "last_acquired_epoch": 1796528963,
+      "problem_id": "abc131_f",
+      "problem_index": "F",
+      "problem_name": "Must Be Rectangular!",
+      "problem_title": "F. Must Be Rectangular!",
+      "problem_url": "https://atcoder.jp/contests/abc131/tasks/abc131_f",
+      "status": "holding",
+      "target_epoch_second": 1796528963,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 140,
+      "target_submission_id": 81330256,
+      "target_submission_url": "https://atcoder.jp/contests/abc131/submissions/81330256"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796526047,
+      "current_language": "Ruby 3.4 (ruby 3.4.5)",
+      "current_length": 121,
+      "current_submission_id": 81329667,
+      "current_submission_url": "https://atcoder.jp/contests/abc216/submissions/81329667",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796526047,
+      "last_acquired_epoch": 1796526047,
+      "problem_id": "abc216_f",
+      "problem_index": "I",
+      "problem_name": "Max Sum Counting",
+      "problem_title": "I. Max Sum Counting",
+      "problem_url": "https://atcoder.jp/contests/abc216/tasks/abc216_f",
+      "status": "holding",
+      "target_epoch_second": 1796526047,
+      "target_language": "Ruby 3.4 (ruby 3.4.5)",
+      "target_length": 121,
+      "target_submission_id": 81329667,
+      "target_submission_url": "https://atcoder.jp/contests/abc216/submissions/81329667"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796517518,
+      "current_language": "Perl (perl 5.38.2)",
+      "current_length": 94,
+      "current_submission_id": 81327812,
+      "current_submission_url": "https://atcoder.jp/contests/abc454/submissions/81327812",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796517518,
+      "last_acquired_epoch": 1796517518,
+      "problem_id": "abc454_d",
+      "problem_index": "G",
+      "problem_name": "(xx)",
+      "problem_title": "G. (xx)",
+      "problem_url": "https://atcoder.jp/contests/abc454/tasks/abc454_d",
+      "status": "holding",
+      "target_epoch_second": 1796517518,
+      "target_language": "Perl (perl 5.38.2)",
+      "target_length": 94,
+      "target_submission_id": 81327812,
+      "target_submission_url": "https://atcoder.jp/contests/abc454/submissions/81327812"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796516718,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 83,
+      "current_submission_id": 81327734,
+      "current_submission_url": "https://atcoder.jp/contests/abc290/submissions/81327734",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796516718,
+      "last_acquired_epoch": 1796516718,
+      "problem_id": "abc290_f",
+      "problem_index": "I",
+      "problem_name": "Maximum Diameter",
+      "problem_title": "I. Maximum Diameter",
+      "problem_url": "https://atcoder.jp/contests/abc290/tasks/abc290_f",
+      "status": "holding",
+      "target_epoch_second": 1796516718,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 83,
+      "target_submission_id": 81327734,
+      "target_submission_url": "https://atcoder.jp/contests/abc290/submissions/81327734"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796515262,
+      "current_language": "Ruby 3.4 (ruby 3.4.5)",
+      "current_length": 86,
+      "current_submission_id": 81327625,
+      "current_submission_url": "https://atcoder.jp/contests/abc276/submissions/81327625",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796515262,
+      "last_acquired_epoch": 1796515262,
+      "problem_id": "abc276_d",
+      "problem_index": "G",
+      "problem_name": "Divide by 2 or 3",
+      "problem_title": "G. Divide by 2 or 3",
+      "problem_url": "https://atcoder.jp/contests/abc276/tasks/abc276_d",
+      "status": "holding",
+      "target_epoch_second": 1796515262,
+      "target_language": "Ruby 3.4 (ruby 3.4.5)",
+      "target_length": 86,
+      "target_submission_id": 81327625,
+      "target_submission_url": "https://atcoder.jp/contests/abc276/submissions/81327625"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796513669,
+      "current_language": "Ruby 3.4 (ruby 3.4.5)",
+      "current_length": 79,
+      "current_submission_id": 81327537,
+      "current_submission_url": "https://atcoder.jp/contests/abc167/submissions/81327537",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796513669,
+      "last_acquired_epoch": 1796513669,
+      "problem_id": "abc167_d",
+      "problem_index": "D",
+      "problem_name": "Teleporter",
+      "problem_title": "D. Teleporter",
+      "problem_url": "https://atcoder.jp/contests/abc167/tasks/abc167_d",
+      "status": "holding",
+      "target_epoch_second": 1796513669,
+      "target_language": "Ruby 3.4 (ruby 3.4.5)",
+      "target_length": 79,
+      "target_submission_id": 81327537,
+      "target_submission_url": "https://atcoder.jp/contests/abc167/submissions/81327537"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796509076,
+      "current_language": "dc 1.5.2 (GNU bc 1.08.2)",
+      "current_length": 61,
+      "current_submission_id": 81327261,
+      "current_submission_url": "https://atcoder.jp/contests/abc172/submissions/81327261",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796509076,
+      "last_acquired_epoch": 1796509076,
+      "problem_id": "abc172_e",
+      "problem_index": "E",
+      "problem_name": "NEQ",
+      "problem_title": "E. NEQ",
+      "problem_url": "https://atcoder.jp/contests/abc172/tasks/abc172_e",
+      "status": "holding",
+      "target_epoch_second": 1796509076,
+      "target_language": "dc 1.5.2 (GNU bc 1.08.2)",
+      "target_length": 61,
+      "target_submission_id": 81327261,
+      "target_submission_url": "https://atcoder.jp/contests/abc172/submissions/81327261"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1796504997,
@@ -607,6 +761,28 @@
       "target_length": 117,
       "target_submission_id": 81326996,
       "target_submission_url": "https://atcoder.jp/contests/abc480/submissions/81326996"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796501517,
+      "current_language": "A言語 (interpreter af48a2a)",
+      "current_length": 100,
+      "current_submission_id": 81326834,
+      "current_submission_url": "https://atcoder.jp/contests/abc462/submissions/81326834",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796501517,
+      "last_acquired_epoch": 1796501517,
+      "problem_id": "abc462_e",
+      "problem_index": "H",
+      "problem_name": "Alternating Costs",
+      "problem_title": "H. Alternating Costs",
+      "problem_url": "https://atcoder.jp/contests/abc462/tasks/abc462_e",
+      "status": "holding",
+      "target_epoch_second": 1796501517,
+      "target_language": "A言語 (interpreter af48a2a)",
+      "target_length": 100,
+      "target_submission_id": 81326834,
+      "target_submission_url": "https://atcoder.jp/contests/abc462/submissions/81326834"
     },
     {
       "acquisition_count": 1,
@@ -9344,61 +9520,179 @@
     }
   ],
   "recommendation_day": "2026-12-06",
-  "recommendations": [
-    {
-      "current": {
-        "contest_id": "arc227",
-        "epoch_second": 1786888846,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 234,
-        "submission_id": 78472913,
-        "submission_url": "https://atcoder.jp/contests/arc227/submissions/78472913",
-        "user_id": "negativesquare"
-      },
-      "problem_id": "arc227_a",
-      "problem_name": "Fermat Point of Binary Strings",
-      "problem_url": "https://atcoder.jp/contests/arc227/tasks/arc227_a"
-    },
-    {
-      "current": {
-        "contest_id": "abc430",
-        "epoch_second": 1793927918,
-        "language": "Uiua (uiua 0.16.2)",
-        "length": 100,
-        "submission_id": 80621361,
-        "submission_url": "https://atcoder.jp/contests/abc430/submissions/80621361",
-        "user_id": "shogo314"
-      },
-      "problem_id": "abc430_f",
-      "problem_name": "Back and Forth Filling ",
-      "problem_url": "https://atcoder.jp/contests/abc430/tasks/abc430_f"
-    },
-    {
-      "current": {
-        "contest_id": "abc377",
-        "epoch_second": 1793532089,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 196,
-        "submission_id": 80544252,
-        "submission_url": "https://atcoder.jp/contests/abc377/submissions/80544252",
-        "user_id": "negativesquare"
-      },
-      "problem_id": "abc377_c",
-      "problem_name": "Avoid Knight Attack",
-      "problem_url": "https://atcoder.jp/contests/abc377/tasks/abc377_c"
-    }
-  ],
+  "recommendations": [],
   "summary": {
     "active_update_count": 25,
-    "ever_held_count": 398,
-    "holding_count": 373,
+    "ever_held_count": 406,
+    "holding_count": 381,
     "loss_event_count": 25,
     "lost_count": 25,
-    "update_log_count": 402,
+    "update_log_count": 410,
     "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc131",
+        "epoch_second": 1796528963,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 140,
+        "submission_id": 81330256,
+        "submission_url": "https://atcoder.jp/contests/abc131/submissions/81330256",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc131",
+        "epoch_second": null,
+        "language": null,
+        "length": 143,
+        "submission_id": 27591227,
+        "submission_url": "https://atcoder.jp/contests/abc131/submissions/27591227",
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc131_f",
+      "problem_name": "Must Be Rectangular!",
+      "problem_url": "https://atcoder.jp/contests/abc131/tasks/abc131_f"
+    },
+    {
+      "after": {
+        "contest_id": "abc216",
+        "epoch_second": 1796526047,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 121,
+        "submission_id": 81329667,
+        "submission_url": "https://atcoder.jp/contests/abc216/submissions/81329667",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc216",
+        "epoch_second": null,
+        "language": null,
+        "length": 127,
+        "submission_id": 25464048,
+        "submission_url": "https://atcoder.jp/contests/abc216/submissions/25464048",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc216_f",
+      "problem_name": "Max Sum Counting",
+      "problem_url": "https://atcoder.jp/contests/abc216/tasks/abc216_f"
+    },
+    {
+      "after": {
+        "contest_id": "abc454",
+        "epoch_second": 1796517518,
+        "language": "Perl (perl 5.38.2)",
+        "length": 94,
+        "submission_id": 81327812,
+        "submission_url": "https://atcoder.jp/contests/abc454/submissions/81327812",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc454",
+        "epoch_second": null,
+        "language": null,
+        "length": 97,
+        "submission_id": 76219028,
+        "submission_url": "https://atcoder.jp/contests/abc454/submissions/76219028",
+        "user_id": "Not_Leonian"
+      },
+      "problem_id": "abc454_d",
+      "problem_name": "(xx)",
+      "problem_url": "https://atcoder.jp/contests/abc454/tasks/abc454_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc290",
+        "epoch_second": 1796516718,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 83,
+        "submission_id": 81327734,
+        "submission_url": "https://atcoder.jp/contests/abc290/submissions/81327734",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc290",
+        "epoch_second": null,
+        "language": null,
+        "length": 93,
+        "submission_id": 39078129,
+        "submission_url": "https://atcoder.jp/contests/abc290/submissions/39078129",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc290_f",
+      "problem_name": "Maximum Diameter",
+      "problem_url": "https://atcoder.jp/contests/abc290/tasks/abc290_f"
+    },
+    {
+      "after": {
+        "contest_id": "abc276",
+        "epoch_second": 1796515262,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 86,
+        "submission_id": 81327625,
+        "submission_url": "https://atcoder.jp/contests/abc276/submissions/81327625",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc276",
+        "epoch_second": null,
+        "language": null,
+        "length": 89,
+        "submission_id": 36265193,
+        "submission_url": "https://atcoder.jp/contests/abc276/submissions/36265193",
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc276_d",
+      "problem_name": "Divide by 2 or 3",
+      "problem_url": "https://atcoder.jp/contests/abc276/tasks/abc276_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc167",
+        "epoch_second": 1796513669,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 79,
+        "submission_id": 81327537,
+        "submission_url": "https://atcoder.jp/contests/abc167/submissions/81327537",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc167",
+        "epoch_second": null,
+        "language": null,
+        "length": 80,
+        "submission_id": 16748785,
+        "submission_url": "https://atcoder.jp/contests/abc167/submissions/16748785",
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc167_d",
+      "problem_name": "Teleporter",
+      "problem_url": "https://atcoder.jp/contests/abc167/tasks/abc167_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc172",
+        "epoch_second": 1796509076,
+        "language": "dc 1.5.2 (GNU bc 1.08.2)",
+        "length": 61,
+        "submission_id": 81327261,
+        "submission_url": "https://atcoder.jp/contests/abc172/submissions/81327261",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc172",
+        "epoch_second": null,
+        "language": null,
+        "length": 62,
+        "submission_id": 15687799,
+        "submission_url": "https://atcoder.jp/contests/abc172/submissions/15687799",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc172_e",
+      "problem_name": "NEQ",
+      "problem_url": "https://atcoder.jp/contests/abc172/tasks/abc172_e"
+    },
     {
       "after": {
         "contest_id": "abc480",
@@ -9421,6 +9715,29 @@
       "problem_id": "abc480_f",
       "problem_name": "Cake Cutting",
       "problem_url": "https://atcoder.jp/contests/abc480/tasks/abc480_f"
+    },
+    {
+      "after": {
+        "contest_id": "abc462",
+        "epoch_second": 1796501517,
+        "language": "A言語 (interpreter af48a2a)",
+        "length": 100,
+        "submission_id": 81326834,
+        "submission_url": "https://atcoder.jp/contests/abc462/submissions/81326834",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc462",
+        "epoch_second": null,
+        "language": null,
+        "length": 103,
+        "submission_id": 80606000,
+        "submission_url": "https://atcoder.jp/contests/abc462/submissions/80606000",
+        "user_id": "shogo314"
+      },
+      "problem_id": "abc462_e",
+      "problem_name": "Alternating Costs",
+      "problem_url": "https://atcoder.jp/contests/abc462/tasks/abc462_e"
     },
     {
       "after": {
