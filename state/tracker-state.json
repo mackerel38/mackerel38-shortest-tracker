@@ -3026,11 +3026,11 @@
     },
     "abc084_d": {
       "contest_id": "abc084",
-      "epoch_second": null,
-      "language": null,
-      "length": 90,
-      "submission_id": 8754393,
-      "user_id": "kotatsugame"
+      "epoch_second": 1796515585,
+      "language": "AWK (GNU awk 5.2.1)",
+      "length": 89,
+      "submission_id": 81327646,
+      "user_id": "mackerel38"
     },
     "abc085_a": {
       "contest_id": "abc085",
@@ -5242,11 +5242,11 @@
     },
     "abc149_e": {
       "contest_id": "abc149",
-      "epoch_second": null,
-      "language": null,
-      "length": 153,
-      "submission_id": 9229606,
-      "user_id": "kotatsugame"
+      "epoch_second": 1796534968,
+      "language": "Octave (GNU Octave 10.2.0)",
+      "length": 122,
+      "submission_id": 81331356,
+      "user_id": "mackerel38"
     },
     "abc149_f": {
       "contest_id": "abc149",
@@ -8266,11 +8266,11 @@
     },
     "abc212_e": {
       "contest_id": "abc212",
-      "epoch_second": null,
-      "language": null,
-      "length": 154,
-      "submission_id": 25008949,
-      "user_id": "Rssll_Krkgrd"
+      "epoch_second": 1796534068,
+      "language": "Octave (GNU Octave 10.2.0)",
+      "length": 149,
+      "submission_id": 81331180,
+      "user_id": "mackerel38"
     },
     "abc212_f": {
       "contest_id": "abc212",
@@ -8578,11 +8578,11 @@
     },
     "abc217_d": {
       "contest_id": "abc217",
-      "epoch_second": null,
-      "language": null,
-      "length": 106,
-      "submission_id": 26037979,
-      "user_id": "kotatsugame"
+      "epoch_second": 1796519129,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "length": 104,
+      "submission_id": 81328012,
+      "user_id": "mackerel38"
     },
     "abc217_e": {
       "contest_id": "abc217",
@@ -11850,11 +11850,11 @@
     },
     "abc268_e": {
       "contest_id": "abc268",
-      "epoch_second": null,
-      "language": null,
-      "length": 147,
-      "submission_id": 34766579,
-      "user_id": "Rssll_Krkgrd"
+      "epoch_second": 1796530141,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "length": 145,
+      "submission_id": 81330516,
+      "user_id": "mackerel38"
     },
     "abc268_f": {
       "contest_id": "abc268",
@@ -12314,11 +12314,11 @@
     },
     "abc275_g": {
       "contest_id": "abc275",
-      "epoch_second": null,
-      "language": null,
-      "length": 248,
-      "submission_id": 36084839,
-      "user_id": "Rssll_Krkgrd"
+      "epoch_second": 1796541367,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "length": 129,
+      "submission_id": 81333094,
+      "user_id": "mackerel38"
     },
     "abc275_h": {
       "contest_id": "abc275",
@@ -15490,11 +15490,11 @@
     },
     "abc327_d": {
       "contest_id": "abc327",
-      "epoch_second": null,
-      "language": null,
-      "length": 121,
-      "submission_id": 47343237,
-      "user_id": "Rssll_Krkgrd"
+      "epoch_second": 1796525113,
+      "language": "Python (PyPy 3.11-v7.3.20)",
+      "length": 98,
+      "submission_id": 81329419,
+      "user_id": "mackerel38"
     },
     "abc327_e": {
       "contest_id": "abc327",
@@ -19026,11 +19026,11 @@
     },
     "abc390_e": {
       "contest_id": "abc390",
-      "epoch_second": null,
-      "language": null,
-      "length": 117,
-      "submission_id": 62119321,
-      "user_id": "Rssll_Krkgrd"
+      "epoch_second": 1796524299,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "length": 99,
+      "submission_id": 81329152,
+      "user_id": "mackerel38"
     },
     "abc390_f": {
       "contest_id": "abc390",
@@ -22498,11 +22498,11 @@
     },
     "abc452_e": {
       "contest_id": "abc452",
-      "epoch_second": null,
-      "language": null,
-      "length": 137,
-      "submission_id": 76300937,
-      "user_id": "Not_Leonian"
+      "epoch_second": 1796528545,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "length": 135,
+      "submission_id": 81330146,
+      "user_id": "mackerel38"
     },
     "abc452_f": {
       "contest_id": "abc452",
@@ -22610,11 +22610,11 @@
     },
     "abc454_e": {
       "contest_id": "abc454",
-      "epoch_second": null,
-      "language": null,
-      "length": 157,
-      "submission_id": 76219091,
-      "user_id": "Not_Leonian"
+      "epoch_second": 1796530527,
+      "language": "Ruby 3.4 (ruby 3.4.5)",
+      "length": 156,
+      "submission_id": 81330582,
+      "user_id": "mackerel38"
     },
     "abc454_f": {
       "contest_id": "abc454",
@@ -23018,11 +23018,11 @@
     },
     "abc461_g": {
       "contest_id": "abc461",
-      "epoch_second": null,
-      "language": null,
-      "length": 159,
-      "submission_id": 76549434,
-      "user_id": "Not_Leonian"
+      "epoch_second": 1796532833,
+      "language": "Octave (GNU Octave 10.2.0)",
+      "length": 92,
+      "submission_id": 81330960,
+      "user_id": "mackerel38"
     },
     "abc462_a": {
       "contest_id": "abc462",
@@ -24458,11 +24458,11 @@
     },
     "abc487_e": {
       "contest_id": "abc487",
-      "epoch_second": 1796476835,
-      "language": "Python (CPython 3.13.7)",
-      "length": 327,
-      "submission_id": 81314550,
-      "user_id": "miztom"
+      "epoch_second": 1796559012,
+      "language": "Python (PyPy 3.11-v7.3.20)",
+      "length": 240,
+      "submission_id": 81337144,
+      "user_id": "kitotch"
     },
     "abc487_f": {
       "contest_id": "abc487",
@@ -58178,11 +58178,11 @@
     },
     "joi2026_yo1c_b": {
       "contest_id": "joi2026yo1c",
-      "epoch_second": null,
-      "language": null,
-      "length": 14,
-      "submission_id": 71057060,
-      "user_id": "i_taku"
+      "epoch_second": 1796527532,
+      "language": "dc 1.5.2 (GNU bc 1.08.2)",
+      "length": 13,
+      "submission_id": 81329941,
+      "user_id": "kukone"
     },
     "joi2026_yo1c_c": {
       "contest_id": "joi2026yo1c",
@@ -80222,6 +80222,16 @@
       "target_length": 68,
       "target_submission_id": 80254741
     },
+    "abc084_d": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796515585,
+      "last_acquired_epoch": 1796515585,
+      "target_contest_id": "abc084",
+      "target_epoch_second": 1796515585,
+      "target_language": "AWK (GNU awk 5.2.1)",
+      "target_length": 89,
+      "target_submission_id": 81327646
+    },
     "abc099_d": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1792767412,
@@ -80302,6 +80312,16 @@
       "target_length": 56,
       "target_submission_id": 80269417
     },
+    "abc149_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796534968,
+      "last_acquired_epoch": 1796534968,
+      "target_contest_id": "abc149",
+      "target_epoch_second": 1796534968,
+      "target_language": "Octave (GNU Octave 10.2.0)",
+      "target_length": 122,
+      "target_submission_id": 81331356
+    },
     "abc151_e": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1792447225,
@@ -80372,6 +80392,16 @@
       "target_length": 82,
       "target_submission_id": 80279741
     },
+    "abc212_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796534068,
+      "last_acquired_epoch": 1796534068,
+      "target_contest_id": "abc212",
+      "target_epoch_second": 1796534068,
+      "target_language": "Octave (GNU Octave 10.2.0)",
+      "target_length": 149,
+      "target_submission_id": 81331180
+    },
     "abc216_f": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1796526047,
@@ -80381,6 +80411,16 @@
       "target_language": "Ruby 3.4 (ruby 3.4.5)",
       "target_length": 121,
       "target_submission_id": 81329667
+    },
+    "abc217_d": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796519129,
+      "last_acquired_epoch": 1796519129,
+      "target_contest_id": "abc217",
+      "target_epoch_second": 1796519129,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 104,
+      "target_submission_id": 81328012
     },
     "abc222_d": {
       "acquisition_count": 1,
@@ -80452,6 +80492,26 @@
       "target_length": 63,
       "target_submission_id": 80270278
     },
+    "abc268_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796530141,
+      "last_acquired_epoch": 1796530141,
+      "target_contest_id": "abc268",
+      "target_epoch_second": 1796530141,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 145,
+      "target_submission_id": 81330516
+    },
+    "abc275_g": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796541367,
+      "last_acquired_epoch": 1796541367,
+      "target_contest_id": "abc275",
+      "target_epoch_second": 1796541367,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 129,
+      "target_submission_id": 81333094
+    },
     "abc276_d": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1796515262,
@@ -80502,6 +80562,16 @@
       "target_length": 96,
       "target_submission_id": 80230795
     },
+    "abc327_d": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796525113,
+      "last_acquired_epoch": 1796525113,
+      "target_contest_id": "abc327",
+      "target_epoch_second": 1796525113,
+      "target_language": "Python (PyPy 3.11-v7.3.20)",
+      "target_length": 98,
+      "target_submission_id": 81329419
+    },
     "abc328_c": {
       "acquisition_count": 2,
       "first_acquired_epoch": 1792591464,
@@ -80551,6 +80621,16 @@
       "target_language": "C++23 (GCC 15.2.0)",
       "target_length": 386,
       "target_submission_id": 77875986
+    },
+    "abc390_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796524299,
+      "last_acquired_epoch": 1796524299,
+      "target_contest_id": "abc390",
+      "target_epoch_second": 1796524299,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 99,
+      "target_submission_id": 81329152
     },
     "abc391_b": {
       "acquisition_count": 1,
@@ -80742,6 +80822,16 @@
       "target_length": 62,
       "target_submission_id": 80236613
     },
+    "abc452_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796528545,
+      "last_acquired_epoch": 1796528545,
+      "target_contest_id": "abc452",
+      "target_epoch_second": 1796528545,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 135,
+      "target_submission_id": 81330146
+    },
     "abc454_d": {
       "acquisition_count": 1,
       "first_acquired_epoch": 1796517518,
@@ -80751,6 +80841,26 @@
       "target_language": "Perl (perl 5.38.2)",
       "target_length": 94,
       "target_submission_id": 81327812
+    },
+    "abc454_e": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796530527,
+      "last_acquired_epoch": 1796530527,
+      "target_contest_id": "abc454",
+      "target_epoch_second": 1796530527,
+      "target_language": "Ruby 3.4 (ruby 3.4.5)",
+      "target_length": 156,
+      "target_submission_id": 81330582
+    },
+    "abc461_g": {
+      "acquisition_count": 1,
+      "first_acquired_epoch": 1796532833,
+      "last_acquired_epoch": 1796532833,
+      "target_contest_id": "abc461",
+      "target_epoch_second": 1796532833,
+      "target_language": "Octave (GNU Octave 10.2.0)",
+      "target_length": 92,
+      "target_submission_id": 81330960
     },
     "abc462_b": {
       "acquisition_count": 1,
@@ -84224,9 +84334,11 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1796529509,
+  "last_checked_epoch": 1796562908,
   "recommendation_day": "2026-12-06",
-  "recommendations": [],
+  "recommendations": [
+    "abc430_f"
+  ],
   "submission_details": {
     "50666051": {
       "epoch_second": 1708171200,
@@ -107356,6 +107468,10 @@
       "epoch_second": 1796515262,
       "language": "Ruby 3.4 (ruby 3.4.5)"
     },
+    "81327646": {
+      "epoch_second": 1796515585,
+      "language": "AWK (GNU awk 5.2.1)"
+    },
     "81327734": {
       "epoch_second": 1796516718,
       "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
@@ -107363,6 +107479,18 @@
     "81327812": {
       "epoch_second": 1796517518,
       "language": "Perl (perl 5.38.2)"
+    },
+    "81328012": {
+      "epoch_second": 1796519129,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
+    "81329152": {
+      "epoch_second": 1796524299,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
+    "81329419": {
+      "epoch_second": 1796525113,
+      "language": "Python (PyPy 3.11-v7.3.20)"
     },
     "81329564": {
       "epoch_second": 1796525690,
@@ -107380,9 +107508,45 @@
       "epoch_second": 1796526047,
       "language": "Ruby 3.4 (ruby 3.4.5)"
     },
+    "81329941": {
+      "epoch_second": 1796527532,
+      "language": "dc 1.5.2 (GNU bc 1.08.2)"
+    },
+    "81330146": {
+      "epoch_second": 1796528545,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
     "81330256": {
       "epoch_second": 1796528963,
       "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
+    "81330516": {
+      "epoch_second": 1796530141,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
+    "81330582": {
+      "epoch_second": 1796530527,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81330960": {
+      "epoch_second": 1796532833,
+      "language": "Octave (GNU Octave 10.2.0)"
+    },
+    "81331180": {
+      "epoch_second": 1796534068,
+      "language": "Octave (GNU Octave 10.2.0)"
+    },
+    "81331356": {
+      "epoch_second": 1796534968,
+      "language": "Octave (GNU Octave 10.2.0)"
+    },
+    "81333094": {
+      "epoch_second": 1796541367,
+      "language": "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    },
+    "81337144": {
+      "epoch_second": 1796559012,
+      "language": "Python (PyPy 3.11-v7.3.20)"
     }
   },
   "target_language_index_complete": true,
@@ -107780,6 +107944,9 @@
     "abc082_b": [
       "C++ 20 (gcc 12.2)"
     ],
+    "abc084_d": [
+      "AWK (GNU awk 5.2.1)"
+    ],
     "abc086_a": [
       "C++ 20 (gcc 12.2)"
     ],
@@ -107910,6 +108077,9 @@
     "abc149_c": [
       "C++ 23 (gcc 12.2)"
     ],
+    "abc149_e": [
+      "Octave (GNU Octave 10.2.0)"
+    ],
     "abc150_e": [
       "C++ 20 (gcc 12.2)"
     ],
@@ -107988,7 +108158,8 @@
       "C++ 20 (gcc 12.2)"
     ],
     "abc196_f": [
-      "C++ 20 (gcc 12.2)"
+      "C++ 20 (gcc 12.2)",
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
     ],
     "abc197_e": [
       "C++ 20 (gcc 12.2)"
@@ -108012,7 +108183,8 @@
       "C++ 20 (gcc 12.2)"
     ],
     "abc212_e": [
-      "C++ 20 (gcc 12.2)"
+      "C++ 20 (gcc 12.2)",
+      "Octave (GNU Octave 10.2.0)"
     ],
     "abc213_d": [
       "C++ 20 (gcc 12.2)"
@@ -108022,6 +108194,9 @@
     ],
     "abc216_f": [
       "Ruby 3.4 (ruby 3.4.5)"
+    ],
+    "abc217_d": [
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
     ],
     "abc219_d": [
       "C++ 20 (gcc 12.2)"
@@ -108141,6 +108316,9 @@
     "abc268_c": [
       "C++ 20 (gcc 12.2)"
     ],
+    "abc268_e": [
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    ],
     "abc269_d": [
       "C++ 20 (gcc 12.2)"
     ],
@@ -108166,7 +108344,8 @@
       "C++ 20 (gcc 12.2)"
     ],
     "abc275_g": [
-      "C++ 20 (gcc 12.2)"
+      "C++ 20 (gcc 12.2)",
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
     ],
     "abc276_d": [
       "C++23 (GCC 15.2.0)",
@@ -108303,6 +108482,9 @@
     ],
     "abc326_g": [
       "C++ 20 (gcc 12.2)"
+    ],
+    "abc327_d": [
+      "Python (PyPy 3.11-v7.3.20)"
     ],
     "abc327_f": [
       "C++ 20 (gcc 12.2)"
@@ -108788,7 +108970,8 @@
       "C++ 20 (gcc 12.2)"
     ],
     "abc390_e": [
-      "C++ 20 (gcc 12.2)"
+      "C++ 20 (gcc 12.2)",
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
     ],
     "abc391_a": [
       "Python (CPython 3.11.4)"
@@ -109600,6 +109783,9 @@
     "abc452_d": [
       "Uiua (uiua 0.16.2)"
     ],
+    "abc452_e": [
+      "cLay (cLay 20250308-1 (GCC 15.2.0))"
+    ],
     "abc453_a": [
       "C++23 (GCC 15.2.0)"
     ],
@@ -109620,6 +109806,9 @@
     ],
     "abc454_d": [
       "Perl (perl 5.38.2)"
+    ],
+    "abc454_e": [
+      "Ruby 3.4 (ruby 3.4.5)"
     ],
     "abc455_a": [
       "C++23 (GCC 15.2.0)"
@@ -109727,6 +109916,9 @@
     ],
     "abc461_a": [
       "Piet (your-diary/piet_programming_language 3.0.0) (PPM image)"
+    ],
+    "abc461_g": [
+      "Octave (GNU Octave 10.2.0)"
     ],
     "abc462_a": [
       "Piet (your-diary/piet_programming_language 3.0.0) (PPM image)"
@@ -110010,6 +110202,12 @@
     ],
     "abc486_f": [
       "A言語 (interpreter af48a2a)"
+    ],
+    "abc487_e": [
+      "C++23 (GCC 15.2.0)"
+    ],
+    "abc487_g": [
+      "C++23 (GCC 15.2.0)"
     ],
     "abl_c": [
       "C++ 20 (gcc 12.2)"
@@ -112902,6 +113100,7 @@
     "abc057_d:80276226",
     "abc073_d:80281371",
     "abc079_d:80254741",
+    "abc084_d:81327646",
     "abc099_d:80281595",
     "abc104_d:80272810",
     "abc112_c:80287431",
@@ -112910,6 +113109,7 @@
     "abc131_f:81330256",
     "abc134_e:80247537",
     "abc141_d:80269417",
+    "abc149_e:81331356",
     "abc151_e:80205334",
     "abc167_d:81327537",
     "abc172_e:81327261",
@@ -112917,7 +113117,9 @@
     "abc183_c:80289290",
     "abc190_c:80288704",
     "abc207_c:80279741",
+    "abc212_e:81331180",
     "abc216_f:81329667",
+    "abc217_d:81328012",
     "abc222_d:80269450",
     "abc224_b:80215175",
     "abc252_f:80208758",
@@ -112925,6 +113127,8 @@
     "abc255_b:80269868",
     "abc264_c:80288326",
     "abc267_c:80270278",
+    "abc268_e:81330516",
+    "abc275_g:81333094",
     "abc276_d:81327625",
     "abc290_f:81327734",
     "abc293_c:80289154",
@@ -112932,12 +113136,14 @@
     "abc300_b:80277650",
     "abc300_b:80284616",
     "abc301_c:80230795",
+    "abc327_d:81329419",
     "abc328_c:80242294",
     "abc328_c:80263774",
     "abc328_c:80284743",
     "abc352_b:80240158",
     "abc362_c:80273214",
     "abc363_c:80250118",
+    "abc390_e:81329152",
     "abc391_b:80213637",
     "abc391_e:80248069",
     "abc392_c:80206261",
@@ -112961,7 +113167,10 @@
     "abc438_f:81247896",
     "abc441_f:81248722",
     "abc452_d:80236613",
+    "abc452_e:81330146",
     "abc454_d:81327812",
+    "abc454_e:81330582",
+    "abc461_g:81330960",
     "abc462_b:80215069",
     "abc462_e:81326834",
     "abc462_f:81264687",
@@ -121024,6 +121233,25 @@
     },
     {
       "after": {
+        "contest_id": "abc084",
+        "epoch_second": 1796515585,
+        "language": "AWK (GNU awk 5.2.1)",
+        "length": 89,
+        "submission_id": 81327646,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc084",
+        "epoch_second": null,
+        "language": null,
+        "length": 90,
+        "submission_id": 8754393,
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc084_d"
+    },
+    {
+      "after": {
         "contest_id": "abc290",
         "epoch_second": 1796516718,
         "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
@@ -121062,6 +121290,63 @@
     },
     {
       "after": {
+        "contest_id": "abc217",
+        "epoch_second": 1796519129,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 104,
+        "submission_id": 81328012,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc217",
+        "epoch_second": null,
+        "language": null,
+        "length": 106,
+        "submission_id": 26037979,
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc217_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc390",
+        "epoch_second": 1796524299,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 99,
+        "submission_id": 81329152,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc390",
+        "epoch_second": null,
+        "language": null,
+        "length": 117,
+        "submission_id": 62119321,
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc390_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc327",
+        "epoch_second": 1796525113,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 98,
+        "submission_id": 81329419,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc327",
+        "epoch_second": null,
+        "language": null,
+        "length": 121,
+        "submission_id": 47343237,
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc327_d"
+    },
+    {
+      "after": {
         "contest_id": "abc216",
         "epoch_second": 1796526047,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -121081,6 +121366,25 @@
     },
     {
       "after": {
+        "contest_id": "abc452",
+        "epoch_second": 1796528545,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 135,
+        "submission_id": 81330146,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc452",
+        "epoch_second": null,
+        "language": null,
+        "length": 137,
+        "submission_id": 76300937,
+        "user_id": "Not_Leonian"
+      },
+      "problem_id": "abc452_e"
+    },
+    {
+      "after": {
         "contest_id": "abc131",
         "epoch_second": 1796528963,
         "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
@@ -121097,6 +121401,120 @@
         "user_id": "kotatsugame"
       },
       "problem_id": "abc131_f"
+    },
+    {
+      "after": {
+        "contest_id": "abc268",
+        "epoch_second": 1796530141,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 145,
+        "submission_id": 81330516,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc268",
+        "epoch_second": null,
+        "language": null,
+        "length": 147,
+        "submission_id": 34766579,
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc268_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc454",
+        "epoch_second": 1796530527,
+        "language": "Ruby 3.4 (ruby 3.4.5)",
+        "length": 156,
+        "submission_id": 81330582,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc454",
+        "epoch_second": null,
+        "language": null,
+        "length": 157,
+        "submission_id": 76219091,
+        "user_id": "Not_Leonian"
+      },
+      "problem_id": "abc454_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc461",
+        "epoch_second": 1796532833,
+        "language": "Octave (GNU Octave 10.2.0)",
+        "length": 92,
+        "submission_id": 81330960,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc461",
+        "epoch_second": null,
+        "language": null,
+        "length": 159,
+        "submission_id": 76549434,
+        "user_id": "Not_Leonian"
+      },
+      "problem_id": "abc461_g"
+    },
+    {
+      "after": {
+        "contest_id": "abc212",
+        "epoch_second": 1796534068,
+        "language": "Octave (GNU Octave 10.2.0)",
+        "length": 149,
+        "submission_id": 81331180,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc212",
+        "epoch_second": null,
+        "language": null,
+        "length": 154,
+        "submission_id": 25008949,
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc212_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc149",
+        "epoch_second": 1796534968,
+        "language": "Octave (GNU Octave 10.2.0)",
+        "length": 122,
+        "submission_id": 81331356,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc149",
+        "epoch_second": null,
+        "language": null,
+        "length": 153,
+        "submission_id": 9229606,
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc149_e"
+    },
+    {
+      "after": {
+        "contest_id": "abc275",
+        "epoch_second": 1796541367,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 129,
+        "submission_id": 81333094,
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc275",
+        "epoch_second": null,
+        "language": null,
+        "length": 248,
+        "submission_id": 36084839,
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc275_g"
     }
   ],
   "version": 2
