@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796611676,
-  "generated_iso": "2026-12-07T02:47:56+00:00",
+  "generated_epoch": 1796648288,
+  "generated_iso": "2026-12-07T12:58:08+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -586,6 +586,72 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796626869,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 183,
+      "current_submission_id": 81344947,
+      "current_submission_url": "https://atcoder.jp/contests/abc033/submissions/81344947",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796626869,
+      "last_acquired_epoch": 1796626869,
+      "problem_id": "abc033_d",
+      "problem_index": "D",
+      "problem_name": "三角形の分類",
+      "problem_title": "D. 三角形の分類",
+      "problem_url": "https://atcoder.jp/contests/abc033/tasks/abc033_d",
+      "status": "holding",
+      "target_epoch_second": 1796626869,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 183,
+      "target_submission_id": 81344947,
+      "target_submission_url": "https://atcoder.jp/contests/abc033/submissions/81344947"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796608174,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 191,
+      "current_submission_id": 81342179,
+      "current_submission_url": "https://atcoder.jp/contests/abc040/submissions/81342179",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796608174,
+      "last_acquired_epoch": 1796608174,
+      "problem_id": "abc040_d",
+      "problem_index": "D",
+      "problem_name": "道路の老朽化対策について",
+      "problem_title": "D. 道路の老朽化対策について",
+      "problem_url": "https://atcoder.jp/contests/abc040/tasks/abc040_d",
+      "status": "holding",
+      "target_epoch_second": 1796608174,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 191,
+      "target_submission_id": 81342179,
+      "target_submission_url": "https://atcoder.jp/contests/abc040/submissions/81342179"
+    },
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796607972,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 257,
+      "current_submission_id": 81342156,
+      "current_submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796607972,
+      "last_acquired_epoch": 1796607972,
+      "problem_id": "abc456_f",
+      "problem_index": "F",
+      "problem_name": "Plan Holidays",
+      "problem_title": "F. Plan Holidays",
+      "problem_url": "https://atcoder.jp/contests/abc456/tasks/abc456_f",
+      "status": "holding",
+      "target_epoch_second": 1796607972,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 257,
+      "target_submission_id": 81342156,
+      "target_submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1796604151,
@@ -2687,9 +2753,9 @@
       "first_acquired_epoch": 1792487066,
       "last_acquired_epoch": 1792487066,
       "problem_id": "abc462_b",
-      "problem_index": "C",
+      "problem_index": "D",
       "problem_name": "Gift",
-      "problem_title": "C. Gift",
+      "problem_title": "D. Gift",
       "problem_url": "https://atcoder.jp/contests/abc462/tasks/abc462_b",
       "status": "holding",
       "target_epoch_second": 1792487066,
@@ -3457,9 +3523,9 @@
       "first_acquired_epoch": 1791494581,
       "last_acquired_epoch": 1791494581,
       "problem_id": "abc478_d",
-      "problem_index": "D",
+      "problem_index": "G",
       "problem_name": "Range Set Insertion Query",
-      "problem_title": "D. Range Set Insertion Query",
+      "problem_title": "G. Range Set Insertion Query",
       "problem_url": "https://atcoder.jp/contests/abc478/tasks/abc478_d",
       "status": "holding",
       "target_epoch_second": 1791494581,
@@ -9784,33 +9850,87 @@
     }
   ],
   "recommendation_day": "2026-12-07",
-  "recommendations": [
-    {
-      "current": {
-        "contest_id": "abc487",
-        "epoch_second": 1796486051,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 506,
-        "submission_id": 81325109,
-        "submission_url": "https://atcoder.jp/contests/abc487/submissions/81325109",
-        "user_id": "sasa8uyauya"
-      },
-      "problem_id": "abc487_g",
-      "problem_name": "D///v///s///ble",
-      "problem_url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
-    }
-  ],
+  "recommendations": [],
   "summary": {
     "active_update_count": 25,
-    "ever_held_count": 418,
-    "holding_count": 393,
+    "ever_held_count": 421,
+    "holding_count": 396,
     "loss_event_count": 25,
     "lost_count": 25,
-    "update_log_count": 422,
+    "update_log_count": 425,
     "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc033",
+        "epoch_second": 1796626869,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 183,
+        "submission_id": 81344947,
+        "submission_url": "https://atcoder.jp/contests/abc033/submissions/81344947",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc033",
+        "epoch_second": null,
+        "language": null,
+        "length": 285,
+        "submission_id": 14461709,
+        "submission_url": "https://atcoder.jp/contests/abc033/submissions/14461709",
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc033_d",
+      "problem_name": "三角形の分類",
+      "problem_url": "https://atcoder.jp/contests/abc033/tasks/abc033_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc040",
+        "epoch_second": 1796608174,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 191,
+        "submission_id": 81342179,
+        "submission_url": "https://atcoder.jp/contests/abc040/submissions/81342179",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc040",
+        "epoch_second": null,
+        "language": null,
+        "length": 206,
+        "submission_id": 16566244,
+        "submission_url": "https://atcoder.jp/contests/abc040/submissions/16566244",
+        "user_id": "kotatsugame"
+      },
+      "problem_id": "abc040_d",
+      "problem_name": "道路の老朽化対策について",
+      "problem_url": "https://atcoder.jp/contests/abc040/tasks/abc040_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc456",
+        "epoch_second": 1796607972,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 257,
+        "submission_id": 81342156,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc456",
+        "epoch_second": null,
+        "language": null,
+        "length": 265,
+        "submission_id": 76198170,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/76198170",
+        "user_id": "Not_Leonian"
+      },
+      "problem_id": "abc456_f",
+      "problem_name": "Plan Holidays",
+      "problem_url": "https://atcoder.jp/contests/abc456/tasks/abc456_f"
+    },
     {
       "after": {
         "contest_id": "abc388",
