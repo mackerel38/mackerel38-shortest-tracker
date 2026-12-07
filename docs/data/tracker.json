@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796592117,
-  "generated_iso": "2026-12-06T21:21:57+00:00",
+  "generated_epoch": 1796611676,
+  "generated_iso": "2026-12-07T02:47:56+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -586,6 +586,28 @@
     "Recommendedは、mackerel38の提出言語がC++だけで、現在のShortest言語が指定除外言語ではない問題から選びます。"
   ],
   "problems": [
+    {
+      "acquisition_count": 1,
+      "current_epoch_second": 1796604151,
+      "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "current_length": 189,
+      "current_submission_id": 81341750,
+      "current_submission_url": "https://atcoder.jp/contests/abc388/submissions/81341750",
+      "current_user_id": "mackerel38",
+      "first_acquired_epoch": 1796604151,
+      "last_acquired_epoch": 1796604151,
+      "problem_id": "abc388_g",
+      "problem_index": "G",
+      "problem_name": "Simultaneous Kagamimochi 2",
+      "problem_title": "G. Simultaneous Kagamimochi 2",
+      "problem_url": "https://atcoder.jp/contests/abc388/tasks/abc388_g",
+      "status": "holding",
+      "target_epoch_second": 1796604151,
+      "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+      "target_length": 189,
+      "target_submission_id": 81341750,
+      "target_submission_url": "https://atcoder.jp/contests/abc388/submissions/81341750"
+    },
     {
       "acquisition_count": 1,
       "current_epoch_second": 1796541367,
@@ -9765,30 +9787,53 @@
   "recommendations": [
     {
       "current": {
-        "contest_id": "abc396",
-        "epoch_second": 1789528105,
+        "contest_id": "abc487",
+        "epoch_second": 1796486051,
         "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 181,
-        "submission_id": 79288905,
-        "submission_url": "https://atcoder.jp/contests/abc396/submissions/79288905",
-        "user_id": "negativesquare"
+        "length": 506,
+        "submission_id": 81325109,
+        "submission_url": "https://atcoder.jp/contests/abc487/submissions/81325109",
+        "user_id": "sasa8uyauya"
       },
-      "problem_id": "abc396_f",
-      "problem_name": "Rotated Inversions",
-      "problem_url": "https://atcoder.jp/contests/abc396/tasks/abc396_f"
+      "problem_id": "abc487_g",
+      "problem_name": "D///v///s///ble",
+      "problem_url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
     }
   ],
   "summary": {
     "active_update_count": 25,
-    "ever_held_count": 417,
-    "holding_count": 392,
+    "ever_held_count": 418,
+    "holding_count": 393,
     "loss_event_count": 25,
     "lost_count": 25,
-    "update_log_count": 421,
+    "update_log_count": 422,
     "updated_count": 25
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc388",
+        "epoch_second": 1796604151,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 189,
+        "submission_id": 81341750,
+        "submission_url": "https://atcoder.jp/contests/abc388/submissions/81341750",
+        "user_id": "mackerel38"
+      },
+      "before": {
+        "contest_id": "abc388",
+        "epoch_second": null,
+        "language": null,
+        "length": 232,
+        "submission_id": 61620636,
+        "submission_url": "https://atcoder.jp/contests/abc388/submissions/61620636",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "abc388_g",
+      "problem_name": "Simultaneous Kagamimochi 2",
+      "problem_url": "https://atcoder.jp/contests/abc388/tasks/abc388_g"
+    },
     {
       "after": {
         "contest_id": "abc275",
