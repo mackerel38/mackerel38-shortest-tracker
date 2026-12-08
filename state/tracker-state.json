@@ -21972,9 +21972,9 @@
       "contest_id": "abc443",
       "epoch_second": null,
       "language": null,
-      "length": 23,
-      "submission_id": 72914598,
-      "user_id": "Fleur"
+      "length": 22,
+      "submission_id": 81349256,
+      "user_id": "shogo314"
     },
     "abc443_c": {
       "contest_id": "abc443",
@@ -24458,10 +24458,10 @@
     },
     "abc487_e": {
       "contest_id": "abc487",
-      "epoch_second": 1796610508,
+      "epoch_second": 1796686917,
       "language": "Python (PyPy 3.11-v7.3.20)",
-      "length": 230,
-      "submission_id": 81342461,
+      "length": 223,
+      "submission_id": 81355083,
       "user_id": "kitotch"
     },
     "abc487_f": {
@@ -24900,9 +24900,9 @@
       "contest_id": "agc007",
       "epoch_second": null,
       "language": null,
-      "length": 888,
-      "submission_id": 30317256,
-      "user_id": "bakimomo"
+      "length": 739,
+      "submission_id": 81350108,
+      "user_id": "MyukiKatto"
     },
     "agc007_f": {
       "contest_id": "agc007",
@@ -47466,11 +47466,11 @@
     },
     "awc0216_e": {
       "contest_id": "awc0216",
-      "epoch_second": 1796645649,
-      "language": "C++23 (GCC 15.2.0)",
-      "length": 1065,
-      "submission_id": 81350215,
-      "user_id": "curlin"
+      "epoch_second": 1796652918,
+      "language": "Python (CPython 3.13.7)",
+      "length": 694,
+      "submission_id": 81352147,
+      "user_id": "sasa8uyauya"
     },
     "awtf2024_a": {
       "contest_id": "awtf2024-open",
@@ -84414,8 +84414,8 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1796648288,
-  "recommendation_day": "2026-12-07",
+  "last_checked_epoch": 1796698456,
+  "recommendation_day": "2026-12-08",
   "recommendations": [],
   "submission_details": {
     "50666051": {
@@ -107789,6 +107789,14 @@
     "81350624": {
       "epoch_second": 1796647111,
       "language": "Uiua (uiua 0.16.2)"
+    },
+    "81352147": {
+      "epoch_second": 1796652918,
+      "language": "Python (CPython 3.13.7)"
+    },
+    "81355083": {
+      "epoch_second": 1796686917,
+      "language": "Python (PyPy 3.11-v7.3.20)"
     }
   },
   "target_language_index_complete": true,
