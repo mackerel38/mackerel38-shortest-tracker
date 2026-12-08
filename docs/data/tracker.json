@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796698456,
-  "generated_iso": "2026-12-08T02:54:16+00:00",
+  "generated_epoch": 1796738829,
+  "generated_iso": "2026-12-08T14:07:09+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -2511,9 +2511,9 @@
       "first_acquired_epoch": 1792644064,
       "last_acquired_epoch": 1792644064,
       "problem_id": "abc363_c",
-      "problem_index": "F",
+      "problem_index": "E",
       "problem_name": "Avoid K Palindrome 2",
-      "problem_title": "F. Avoid K Palindrome 2",
+      "problem_title": "E. Avoid K Palindrome 2",
       "problem_url": "https://atcoder.jp/contests/abc363/tasks/abc363_c",
       "status": "holding",
       "target_epoch_second": 1792644064,

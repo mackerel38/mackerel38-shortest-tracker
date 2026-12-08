@@ -18250,11 +18250,11 @@
     },
     "abc376_f": {
       "contest_id": "abc376",
-      "epoch_second": null,
-      "language": null,
-      "length": 349,
-      "submission_id": 58991278,
-      "user_id": "vwxyz"
+      "epoch_second": 1796724181,
+      "language": "Python (PyPy 3.11-v7.3.20)",
+      "length": 288,
+      "submission_id": 81362703,
+      "user_id": "negativesquare"
     },
     "abc376_g": {
       "contest_id": "abc376",
@@ -24906,11 +24906,11 @@
     },
     "agc007_f": {
       "contest_id": "agc007",
-      "epoch_second": null,
-      "language": null,
-      "length": 363,
-      "submission_id": 30317302,
-      "user_id": "bakimomo"
+      "epoch_second": 1796700687,
+      "language": "C++23 (GCC 15.2.0)",
+      "length": 298,
+      "submission_id": 81356595,
+      "user_id": "MyukiKatto"
     },
     "agc008_a": {
       "contest_id": "agc008",
@@ -27354,11 +27354,11 @@
     },
     "agc059_f": {
       "contest_id": "agc059",
-      "epoch_second": null,
-      "language": null,
-      "length": 982,
-      "submission_id": 52756585,
-      "user_id": "DaiRuiChen007"
+      "epoch_second": 1796720115,
+      "language": "C++23 (GCC 15.2.0)",
+      "length": 795,
+      "submission_id": 81361410,
+      "user_id": "qiuyuanzhi"
     },
     "agc060_a": {
       "contest_id": "agc060",
@@ -47458,19 +47458,59 @@
     },
     "awc0216_d": {
       "contest_id": "awc0216",
-      "epoch_second": 1796641686,
-      "language": "Python (CPython 3.13.7)",
-      "length": 537,
-      "submission_id": 81348972,
-      "user_id": "harini0411"
+      "epoch_second": 1796700905,
+      "language": "Uiua (uiua 0.16.2)",
+      "length": 105,
+      "submission_id": 81356626,
+      "user_id": "shogo314"
     },
     "awc0216_e": {
       "contest_id": "awc0216",
-      "epoch_second": 1796652918,
-      "language": "Python (CPython 3.13.7)",
-      "length": 694,
-      "submission_id": 81352147,
-      "user_id": "sasa8uyauya"
+      "epoch_second": 1796700924,
+      "language": "A言語 (interpreter af48a2a)",
+      "length": 188,
+      "submission_id": 81356630,
+      "user_id": "shogo314"
+    },
+    "awc0217_a": {
+      "contest_id": "awc0217",
+      "epoch_second": 1796730574,
+      "language": "dc 1.5.2 (GNU bc 1.08.2)",
+      "length": 12,
+      "submission_id": 81364689,
+      "user_id": "shogo314"
+    },
+    "awc0217_b": {
+      "contest_id": "awc0217",
+      "epoch_second": 1796731280,
+      "language": "Uiua (uiua 0.16.2)",
+      "length": 32,
+      "submission_id": 81364872,
+      "user_id": "shogo314"
+    },
+    "awc0217_c": {
+      "contest_id": "awc0217",
+      "epoch_second": 1796729727,
+      "language": "Uiua (uiua 0.16.2)",
+      "length": 26,
+      "submission_id": 81364434,
+      "user_id": "shogo314"
+    },
+    "awc0217_d": {
+      "contest_id": "awc0217",
+      "epoch_second": 1796731089,
+      "language": "Python (PyPy 3.11-v7.3.20)",
+      "length": 324,
+      "submission_id": 81364825,
+      "user_id": "moon17"
+    },
+    "awc0217_e": {
+      "contest_id": "awc0217",
+      "epoch_second": 1796733928,
+      "language": "Python (PyPy 3.11-v7.3.20)",
+      "length": 1396,
+      "submission_id": 81365528,
+      "user_id": "sigtuna"
     },
     "awtf2024_a": {
       "contest_id": "awtf2024-open",
@@ -84414,7 +84454,7 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1796698456,
+  "last_checked_epoch": 1796738829,
   "recommendation_day": "2026-12-08",
   "recommendations": [],
   "submission_details": {
@@ -107796,6 +107836,142 @@
     },
     "81355083": {
       "epoch_second": 1796686917,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81356524": {
+      "epoch_second": 1796700142,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81356595": {
+      "epoch_second": 1796700687,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81356626": {
+      "epoch_second": 1796700905,
+      "language": "Uiua (uiua 0.16.2)"
+    },
+    "81356630": {
+      "epoch_second": 1796700924,
+      "language": "A言語 (interpreter af48a2a)"
+    },
+    "81361410": {
+      "epoch_second": 1796720115,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81362414": {
+      "epoch_second": 1796722990,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81362703": {
+      "epoch_second": 1796724181,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363546": {
+      "epoch_second": 1796727653,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363549": {
+      "epoch_second": 1796727657,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81363565": {
+      "epoch_second": 1796727688,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81363572": {
+      "epoch_second": 1796727700,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363599": {
+      "epoch_second": 1796727744,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363619": {
+      "epoch_second": 1796727766,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81363620": {
+      "epoch_second": 1796727766,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363662": {
+      "epoch_second": 1796727824,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363702": {
+      "epoch_second": 1796727874,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81363764": {
+      "epoch_second": 1796727956,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363792": {
+      "epoch_second": 1796727989,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81363816": {
+      "epoch_second": 1796728046,
+      "language": "Ruby 3.4 (ruby 3.4.5)"
+    },
+    "81363856": {
+      "epoch_second": 1796728123,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364054": {
+      "epoch_second": 1796728527,
+      "language": "Python (CPython 3.13.7)"
+    },
+    "81364192": {
+      "epoch_second": 1796728906,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364200": {
+      "epoch_second": 1796728937,
+      "language": "C++23 (GCC 15.2.0)"
+    },
+    "81364302": {
+      "epoch_second": 1796729326,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364306": {
+      "epoch_second": 1796729330,
+      "language": "dc 1.5.2 (GNU bc 1.08.2)"
+    },
+    "81364366": {
+      "epoch_second": 1796729526,
+      "language": "Uiua (uiua 0.16.2)"
+    },
+    "81364413": {
+      "epoch_second": 1796729659,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364434": {
+      "epoch_second": 1796729727,
+      "language": "Uiua (uiua 0.16.2)"
+    },
+    "81364689": {
+      "epoch_second": 1796730574,
+      "language": "dc 1.5.2 (GNU bc 1.08.2)"
+    },
+    "81364825": {
+      "epoch_second": 1796731089,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364866": {
+      "epoch_second": 1796731268,
+      "language": "Python (PyPy 3.11-v7.3.20)"
+    },
+    "81364872": {
+      "epoch_second": 1796731280,
+      "language": "Uiua (uiua 0.16.2)"
+    },
+    "81364948": {
+      "epoch_second": 1796731588,
+      "language": "Rust (rustc 1.89.0)"
+    },
+    "81365528": {
+      "epoch_second": 1796733928,
       "language": "Python (PyPy 3.11-v7.3.20)"
     }
   },
