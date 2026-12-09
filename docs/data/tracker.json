@@ -576,8 +576,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796738829,
-  "generated_iso": "2026-12-08T14:07:09+00:00",
+  "generated_epoch": 1796777131,
+  "generated_iso": "2026-12-09T00:45:31+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -9849,8 +9849,37 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-08",
-  "recommendations": [],
+  "recommendation_day": "2026-12-09",
+  "recommendations": [
+    {
+      "current": {
+        "contest_id": "arc202",
+        "epoch_second": 1789548546,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 493,
+        "submission_id": 79293821,
+        "submission_url": "https://atcoder.jp/contests/arc202/submissions/79293821",
+        "user_id": "qhr2024"
+      },
+      "problem_id": "arc202_a",
+      "problem_name": "Merge and Increment",
+      "problem_url": "https://atcoder.jp/contests/arc202/tasks/arc202_a"
+    },
+    {
+      "current": {
+        "contest_id": "abc403",
+        "epoch_second": 1789577888,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 272,
+        "submission_id": 79301868,
+        "submission_url": "https://atcoder.jp/contests/abc403/submissions/79301868",
+        "user_id": "negativesquare"
+      },
+      "problem_id": "abc403_f",
+      "problem_name": "Shortest One Formula",
+      "problem_url": "https://atcoder.jp/contests/abc403/tasks/abc403_f"
+    }
+  ],
   "summary": {
     "active_update_count": 25,
     "ever_held_count": 421,
