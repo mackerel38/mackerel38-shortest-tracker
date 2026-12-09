@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "abc123",
+        "epoch_second": 1796816394,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 55,
+        "submission_id": 81377186,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/81377186",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "abc123",
+        "epoch_second": 1792584382,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 62,
+        "submission_id": 80239326,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/80239326",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc123_d",
+      "problem_name": "Cake 123",
+      "problem_url": "https://atcoder.jp/contests/abc123/tasks/abc123_d"
+    },
+    {
+      "after": {
         "contest_id": "awc0026",
         "epoch_second": 1796355779,
         "language": "Ruby 3.4 (ruby 3.4.5)",
@@ -576,8 +599,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796777131,
-  "generated_iso": "2026-12-09T00:45:31+00:00",
+  "generated_epoch": 1796819438,
+  "generated_iso": "2026-12-09T12:30:38+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -2612,12 +2635,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1792584382,
+      "current_epoch_second": 1796816394,
       "current_language": "Uiua (uiua 0.16.2)",
-      "current_length": 62,
-      "current_submission_id": 80239326,
-      "current_submission_url": "https://atcoder.jp/contests/abc123/submissions/80239326",
-      "current_user_id": "mackerel38",
+      "current_length": 55,
+      "current_submission_id": 81377186,
+      "current_submission_url": "https://atcoder.jp/contests/abc123/submissions/81377186",
+      "current_user_id": "yamadanull",
       "first_acquired_epoch": 1792584382,
       "last_acquired_epoch": 1792584382,
       "problem_id": "abc123_d",
@@ -2625,7 +2648,7 @@
       "problem_name": "Cake 123",
       "problem_title": "D. Cake 123",
       "problem_url": "https://atcoder.jp/contests/abc123/tasks/abc123_d",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1792584382,
       "target_language": "Uiua (uiua 0.16.2)",
       "target_length": 62,
@@ -9881,16 +9904,62 @@
     }
   ],
   "summary": {
-    "active_update_count": 25,
+    "active_update_count": 26,
     "ever_held_count": 421,
-    "holding_count": 396,
-    "loss_event_count": 25,
-    "lost_count": 25,
-    "update_log_count": 425,
-    "updated_count": 25
+    "holding_count": 395,
+    "loss_event_count": 26,
+    "lost_count": 26,
+    "update_log_count": 427,
+    "updated_count": 26
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc123",
+        "epoch_second": 1796816394,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 55,
+        "submission_id": 81377186,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/81377186",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "abc123",
+        "epoch_second": 1796815867,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 58,
+        "submission_id": 81377030,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/81377030",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "abc123_d",
+      "problem_name": "Cake 123",
+      "problem_url": "https://atcoder.jp/contests/abc123/tasks/abc123_d"
+    },
+    {
+      "after": {
+        "contest_id": "abc123",
+        "epoch_second": 1796815867,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 58,
+        "submission_id": 81377030,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/81377030",
+        "user_id": "yamadanull"
+      },
+      "before": {
+        "contest_id": "abc123",
+        "epoch_second": 1792584382,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 62,
+        "submission_id": 80239326,
+        "submission_url": "https://atcoder.jp/contests/abc123/submissions/80239326",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc123_d",
+      "problem_name": "Cake 123",
+      "problem_url": "https://atcoder.jp/contests/abc123/tasks/abc123_d"
+    },
     {
       "after": {
         "contest_id": "abc033",
