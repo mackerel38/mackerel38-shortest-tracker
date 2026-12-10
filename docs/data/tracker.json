@@ -2,6 +2,29 @@
   "active_updates": [
     {
       "after": {
+        "contest_id": "abc456",
+        "epoch_second": 1796889158,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 238,
+        "submission_id": 81387489,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/81387489",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc456",
+        "epoch_second": 1796607972,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 257,
+        "submission_id": 81342156,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc456_f",
+      "problem_name": "Plan Holidays",
+      "problem_url": "https://atcoder.jp/contests/abc456/tasks/abc456_f"
+    },
+    {
+      "after": {
         "contest_id": "abc123",
         "epoch_second": 1796816394,
         "language": "Uiua (uiua 0.16.2)",
@@ -599,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796874182,
-  "generated_iso": "2026-12-10T03:43:02+00:00",
+  "generated_epoch": 1796929114,
+  "generated_iso": "2026-12-10T18:58:34+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -655,12 +678,12 @@
     },
     {
       "acquisition_count": 1,
-      "current_epoch_second": 1796607972,
+      "current_epoch_second": 1796889158,
       "current_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
-      "current_length": 257,
-      "current_submission_id": 81342156,
-      "current_submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156",
-      "current_user_id": "mackerel38",
+      "current_length": 238,
+      "current_submission_id": 81387489,
+      "current_submission_url": "https://atcoder.jp/contests/abc456/submissions/81387489",
+      "current_user_id": "shogo314",
       "first_acquired_epoch": 1796607972,
       "last_acquired_epoch": 1796607972,
       "problem_id": "abc456_f",
@@ -668,7 +691,7 @@
       "problem_name": "Plan Holidays",
       "problem_title": "F. Plan Holidays",
       "problem_url": "https://atcoder.jp/contests/abc456/tasks/abc456_f",
-      "status": "holding",
+      "status": "updated",
       "target_epoch_second": 1796607972,
       "target_language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
       "target_length": 257,
@@ -9872,19 +9895,85 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-10",
-  "recommendations": [],
+  "recommendation_day": "2026-12-11",
+  "recommendations": [
+    {
+      "current": {
+        "contest_id": "abc377",
+        "epoch_second": 1793532089,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 196,
+        "submission_id": 80544252,
+        "submission_url": "https://atcoder.jp/contests/abc377/submissions/80544252",
+        "user_id": "negativesquare"
+      },
+      "problem_id": "abc377_c",
+      "problem_name": "Avoid Knight Attack",
+      "problem_url": "https://atcoder.jp/contests/abc377/tasks/abc377_c"
+    },
+    {
+      "current": {
+        "contest_id": "awc0019",
+        "epoch_second": 1796167686,
+        "language": "Uiua (uiua 0.16.2)",
+        "length": 26,
+        "submission_id": 81221036,
+        "submission_url": "https://atcoder.jp/contests/awc0019/submissions/81221036",
+        "user_id": "yamadanull"
+      },
+      "problem_id": "awc0019_c",
+      "problem_name": "Consecutive Card Distribution",
+      "problem_url": "https://atcoder.jp/contests/awc0019/tasks/awc0019_c"
+    },
+    {
+      "current": {
+        "contest_id": "abc487",
+        "epoch_second": 1796821763,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 462,
+        "submission_id": 81378528,
+        "submission_url": "https://atcoder.jp/contests/abc487/submissions/81378528",
+        "user_id": "herman526"
+      },
+      "problem_id": "abc487_g",
+      "problem_name": "D///v///s///ble",
+      "problem_url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
+    }
+  ],
   "summary": {
-    "active_update_count": 26,
+    "active_update_count": 27,
     "ever_held_count": 421,
-    "holding_count": 395,
-    "loss_event_count": 26,
-    "lost_count": 26,
-    "update_log_count": 427,
-    "updated_count": 26
+    "holding_count": 394,
+    "loss_event_count": 27,
+    "lost_count": 27,
+    "update_log_count": 428,
+    "updated_count": 27
   },
   "target_user": "mackerel38",
   "update_log": [
+    {
+      "after": {
+        "contest_id": "abc456",
+        "epoch_second": 1796889158,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 238,
+        "submission_id": 81387489,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/81387489",
+        "user_id": "shogo314"
+      },
+      "before": {
+        "contest_id": "abc456",
+        "epoch_second": 1796607972,
+        "language": "cLay (cLay 20250308-1 (GCC 15.2.0))",
+        "length": 257,
+        "submission_id": 81342156,
+        "submission_url": "https://atcoder.jp/contests/abc456/submissions/81342156",
+        "user_id": "mackerel38"
+      },
+      "problem_id": "abc456_f",
+      "problem_name": "Plan Holidays",
+      "problem_url": "https://atcoder.jp/contests/abc456/tasks/abc456_f"
+    },
     {
       "after": {
         "contest_id": "abc123",
