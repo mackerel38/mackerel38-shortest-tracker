@@ -622,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1796929114,
-  "generated_iso": "2026-12-10T18:58:34+00:00",
+  "generated_epoch": 1797043979,
+  "generated_iso": "2026-12-12T02:52:59+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -9895,35 +9895,21 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-11",
+  "recommendation_day": "2026-12-12",
   "recommendations": [
     {
       "current": {
-        "contest_id": "abc377",
-        "epoch_second": 1793532089,
-        "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 196,
-        "submission_id": 80544252,
-        "submission_url": "https://atcoder.jp/contests/abc377/submissions/80544252",
-        "user_id": "negativesquare"
-      },
-      "problem_id": "abc377_c",
-      "problem_name": "Avoid Knight Attack",
-      "problem_url": "https://atcoder.jp/contests/abc377/tasks/abc377_c"
-    },
-    {
-      "current": {
-        "contest_id": "awc0019",
-        "epoch_second": 1796167686,
+        "contest_id": "awc0018",
+        "epoch_second": 1796164043,
         "language": "Uiua (uiua 0.16.2)",
-        "length": 26,
-        "submission_id": 81221036,
-        "submission_url": "https://atcoder.jp/contests/awc0019/submissions/81221036",
+        "length": 86,
+        "submission_id": 81220865,
+        "submission_url": "https://atcoder.jp/contests/awc0018/submissions/81220865",
         "user_id": "yamadanull"
       },
-      "problem_id": "awc0019_c",
-      "problem_name": "Consecutive Card Distribution",
-      "problem_url": "https://atcoder.jp/contests/awc0019/tasks/awc0019_c"
+      "problem_id": "awc0018_c",
+      "problem_name": "Bulk Character Conversion",
+      "problem_url": "https://atcoder.jp/contests/awc0018/tasks/awc0018_c"
     },
     {
       "current": {
@@ -9938,6 +9924,34 @@
       "problem_id": "abc487_g",
       "problem_name": "D///v///s///ble",
       "problem_url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
+    },
+    {
+      "current": {
+        "contest_id": "joi2022ho",
+        "epoch_second": 1795338700,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 1465,
+        "submission_id": 81030218,
+        "submission_url": "https://atcoder.jp/contests/joi2022ho/submissions/81030218",
+        "user_id": "hamu_chan"
+      },
+      "problem_id": "joi2022ho_d",
+      "problem_name": "鉄道旅行 2 (Railway Trip 2)",
+      "problem_url": "https://atcoder.jp/contests/joi2022ho/tasks/joi2022ho_d"
+    },
+    {
+      "current": {
+        "contest_id": "arc202",
+        "epoch_second": 1789548546,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 493,
+        "submission_id": 79293821,
+        "submission_url": "https://atcoder.jp/contests/arc202/submissions/79293821",
+        "user_id": "qhr2024"
+      },
+      "problem_id": "arc202_a",
+      "problem_name": "Merge and Increment",
+      "problem_url": "https://atcoder.jp/contests/arc202/tasks/arc202_a"
     }
   ],
   "summary": {

@@ -27012,9 +27012,9 @@
       "contest_id": "agc052",
       "epoch_second": null,
       "language": null,
-      "length": 482,
-      "submission_id": 30560454,
-      "user_id": "aaa1a"
+      "length": 469,
+      "submission_id": 81390748,
+      "user_id": "Magicball"
     },
     "agc052_f": {
       "contest_id": "agc052",
@@ -84534,12 +84534,13 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1796929114,
-  "recommendation_day": "2026-12-11",
+  "last_checked_epoch": 1797043979,
+  "recommendation_day": "2026-12-12",
   "recommendations": [
-    "abc377_c",
-    "awc0019_c",
-    "abc487_g"
+    "awc0018_c",
+    "abc487_g",
+    "joi2022ho_d",
+    "arc202_a"
   ],
   "submission_details": {
     "50666051": {
