@@ -622,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1797043979,
-  "generated_iso": "2026-12-12T02:52:59+00:00",
+  "generated_epoch": 1797098114,
+  "generated_iso": "2026-12-12T17:55:14+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -9895,63 +9895,49 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-12",
+  "recommendation_day": "2026-12-13",
   "recommendations": [
     {
       "current": {
-        "contest_id": "awc0018",
-        "epoch_second": 1796164043,
+        "contest_id": "abc193",
+        "epoch_second": 1788684357,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 272,
+        "submission_id": 79034918,
+        "submission_url": "https://atcoder.jp/contests/abc193/submissions/79034918",
+        "user_id": "x20"
+      },
+      "problem_id": "abc193_f",
+      "problem_name": "Zebraness",
+      "problem_url": "https://atcoder.jp/contests/abc193/tasks/abc193_f"
+    },
+    {
+      "current": {
+        "contest_id": "arc229",
+        "epoch_second": 1794798477,
+        "language": "Python (CPython 3.13.7)",
+        "length": 106,
+        "submission_id": 80883040,
+        "submission_url": "https://atcoder.jp/contests/arc229/submissions/80883040",
+        "user_id": "negativesquare"
+      },
+      "problem_id": "arc229_d",
+      "problem_name": "Nim_k ?",
+      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_d"
+    },
+    {
+      "current": {
+        "contest_id": "awc0019",
+        "epoch_second": 1796167686,
         "language": "Uiua (uiua 0.16.2)",
-        "length": 86,
-        "submission_id": 81220865,
-        "submission_url": "https://atcoder.jp/contests/awc0018/submissions/81220865",
+        "length": 26,
+        "submission_id": 81221036,
+        "submission_url": "https://atcoder.jp/contests/awc0019/submissions/81221036",
         "user_id": "yamadanull"
       },
-      "problem_id": "awc0018_c",
-      "problem_name": "Bulk Character Conversion",
-      "problem_url": "https://atcoder.jp/contests/awc0018/tasks/awc0018_c"
-    },
-    {
-      "current": {
-        "contest_id": "abc487",
-        "epoch_second": 1796821763,
-        "language": "C++23 (GCC 15.2.0)",
-        "length": 462,
-        "submission_id": 81378528,
-        "submission_url": "https://atcoder.jp/contests/abc487/submissions/81378528",
-        "user_id": "herman526"
-      },
-      "problem_id": "abc487_g",
-      "problem_name": "D///v///s///ble",
-      "problem_url": "https://atcoder.jp/contests/abc487/tasks/abc487_g"
-    },
-    {
-      "current": {
-        "contest_id": "joi2022ho",
-        "epoch_second": 1795338700,
-        "language": "C++23 (GCC 15.2.0)",
-        "length": 1465,
-        "submission_id": 81030218,
-        "submission_url": "https://atcoder.jp/contests/joi2022ho/submissions/81030218",
-        "user_id": "hamu_chan"
-      },
-      "problem_id": "joi2022ho_d",
-      "problem_name": "鉄道旅行 2 (Railway Trip 2)",
-      "problem_url": "https://atcoder.jp/contests/joi2022ho/tasks/joi2022ho_d"
-    },
-    {
-      "current": {
-        "contest_id": "arc202",
-        "epoch_second": 1789548546,
-        "language": "C++23 (GCC 15.2.0)",
-        "length": 493,
-        "submission_id": 79293821,
-        "submission_url": "https://atcoder.jp/contests/arc202/submissions/79293821",
-        "user_id": "qhr2024"
-      },
-      "problem_id": "arc202_a",
-      "problem_name": "Merge and Increment",
-      "problem_url": "https://atcoder.jp/contests/arc202/tasks/arc202_a"
+      "problem_id": "awc0019_c",
+      "problem_name": "Consecutive Card Distribution",
+      "problem_url": "https://atcoder.jp/contests/awc0019/tasks/awc0019_c"
     }
   ],
   "summary": {
