@@ -622,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1797245193,
-  "generated_iso": "2026-12-14T10:46:33+00:00",
+  "generated_epoch": 1797323216,
+  "generated_iso": "2026-12-15T08:26:56+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -9895,49 +9895,63 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-14",
+  "recommendation_day": "2026-12-15",
   "recommendations": [
     {
       "current": {
-        "contest_id": "awc0019",
-        "epoch_second": 1796167235,
+        "contest_id": "abc473",
+        "epoch_second": 1793383361,
         "language": "Uiua (uiua 0.16.2)",
-        "length": 31,
-        "submission_id": 81221017,
-        "submission_url": "https://atcoder.jp/contests/awc0019/submissions/81221017",
-        "user_id": "yamadanull"
-      },
-      "problem_id": "awc0019_b",
-      "problem_name": "Cheerful Support Message",
-      "problem_url": "https://atcoder.jp/contests/awc0019/tasks/awc0019_b"
-    },
-    {
-      "current": {
-        "contest_id": "arc202",
-        "epoch_second": 1789548546,
-        "language": "C++23 (GCC 15.2.0)",
-        "length": 493,
-        "submission_id": 79293821,
-        "submission_url": "https://atcoder.jp/contests/arc202/submissions/79293821",
-        "user_id": "qhr2024"
-      },
-      "problem_id": "arc202_a",
-      "problem_name": "Merge and Increment",
-      "problem_url": "https://atcoder.jp/contests/arc202/tasks/arc202_a"
-    },
-    {
-      "current": {
-        "contest_id": "abc430",
-        "epoch_second": 1793927918,
-        "language": "Uiua (uiua 0.16.2)",
-        "length": 100,
-        "submission_id": 80621361,
-        "submission_url": "https://atcoder.jp/contests/abc430/submissions/80621361",
+        "length": 28,
+        "submission_id": 80484313,
+        "submission_url": "https://atcoder.jp/contests/abc473/submissions/80484313",
         "user_id": "shogo314"
       },
-      "problem_id": "abc430_f",
-      "problem_name": "Back and Forth Filling ",
-      "problem_url": "https://atcoder.jp/contests/abc430/tasks/abc430_f"
+      "problem_id": "abc473_b",
+      "problem_name": "Old Maid",
+      "problem_url": "https://atcoder.jp/contests/abc473/tasks/abc473_b"
+    },
+    {
+      "current": {
+        "contest_id": "arc196",
+        "epoch_second": 1792503981,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 525,
+        "submission_id": 80221748,
+        "submission_url": "https://atcoder.jp/contests/arc196/submissions/80221748",
+        "user_id": "Rssll_Krkgrd"
+      },
+      "problem_id": "arc196_a",
+      "problem_name": "Adjacent Delete",
+      "problem_url": "https://atcoder.jp/contests/arc196/tasks/arc196_a"
+    },
+    {
+      "current": {
+        "contest_id": "arc229",
+        "epoch_second": 1788625711,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 171,
+        "submission_id": 78987924,
+        "submission_url": "https://atcoder.jp/contests/arc229/submissions/78987924",
+        "user_id": "miztom"
+      },
+      "problem_id": "arc229_c",
+      "problem_name": "Sum of Average 2",
+      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_c"
+    },
+    {
+      "current": {
+        "contest_id": "abc375",
+        "epoch_second": 1796787867,
+        "language": "Python (PyPy 3.11-v7.3.20)",
+        "length": 421,
+        "submission_id": 81370861,
+        "submission_url": "https://atcoder.jp/contests/abc375/submissions/81370861",
+        "user_id": "negativesquare"
+      },
+      "problem_id": "abc375_f",
+      "problem_name": "Road Blocked",
+      "problem_url": "https://atcoder.jp/contests/abc375/tasks/abc375_f"
     }
   ],
   "summary": {
