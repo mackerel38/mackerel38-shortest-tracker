@@ -622,8 +622,8 @@
       "problem_url": "https://atcoder.jp/contests/abc468/tasks/abc468_a"
     }
   ],
-  "generated_epoch": 1797393171,
-  "generated_iso": "2026-12-16T03:52:51+00:00",
+  "generated_epoch": 1797434028,
+  "generated_iso": "2026-12-16T15:13:48+00:00",
   "notes": [
     "初回導入時は、その時点で保持していたShortestを登録します。",
     "一度でもmackerel38がShortestを取った問題は、以後、更新者が誰であってもShortestの更新を記録します。",
@@ -9895,35 +9895,35 @@
       "target_submission_url": "https://atcoder.jp/contests/arc192/submissions/65717458"
     }
   ],
-  "recommendation_day": "2026-12-16",
+  "recommendation_day": "2026-12-17",
   "recommendations": [
     {
       "current": {
-        "contest_id": "arc229",
-        "epoch_second": 1794798477,
-        "language": "Python (CPython 3.13.7)",
-        "length": 106,
-        "submission_id": 80883040,
-        "submission_url": "https://atcoder.jp/contests/arc229/submissions/80883040",
-        "user_id": "negativesquare"
+        "contest_id": "abc193",
+        "epoch_second": 1788684357,
+        "language": "C++23 (GCC 15.2.0)",
+        "length": 272,
+        "submission_id": 79034918,
+        "submission_url": "https://atcoder.jp/contests/abc193/submissions/79034918",
+        "user_id": "x20"
       },
-      "problem_id": "arc229_d",
-      "problem_name": "Nim_k ?",
-      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_d"
+      "problem_id": "abc193_f",
+      "problem_name": "Zebraness",
+      "problem_url": "https://atcoder.jp/contests/abc193/tasks/abc193_f"
     },
     {
       "current": {
-        "contest_id": "abc377",
-        "epoch_second": 1793532089,
+        "contest_id": "arc229",
+        "epoch_second": 1794226254,
         "language": "Python (PyPy 3.11-v7.3.20)",
-        "length": 196,
-        "submission_id": 80544252,
-        "submission_url": "https://atcoder.jp/contests/abc377/submissions/80544252",
+        "length": 114,
+        "submission_id": 80730213,
+        "submission_url": "https://atcoder.jp/contests/arc229/submissions/80730213",
         "user_id": "negativesquare"
       },
-      "problem_id": "abc377_c",
-      "problem_name": "Avoid Knight Attack",
-      "problem_url": "https://atcoder.jp/contests/abc377/tasks/abc377_c"
+      "problem_id": "arc229_b",
+      "problem_name": "Halving Subtraction",
+      "problem_url": "https://atcoder.jp/contests/arc229/tasks/arc229_b"
     }
   ],
   "summary": {

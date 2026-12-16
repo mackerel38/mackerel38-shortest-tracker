@@ -84534,11 +84534,11 @@
     }
   },
   "initialized_at": 1785118603,
-  "last_checked_epoch": 1797393171,
-  "recommendation_day": "2026-12-16",
+  "last_checked_epoch": 1797434028,
+  "recommendation_day": "2026-12-17",
   "recommendations": [
-    "arc229_d",
-    "abc377_c"
+    "abc193_f",
+    "arc229_b"
   ],
   "submission_details": {
     "50666051": {
